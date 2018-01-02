@@ -278,3 +278,146 @@ none
 
 ***
 
+
+
+### **getGroupsCount**
+
+```js
+getGroupsCount: (connect, contract, from) 
+```
+
+This method is called to get the number of groups in the groups array.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+1.	connect – The address of an access manager contract instance.
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+
+**Returns**
+
+1.	uint count – The total number of created groups in the crowdsale. 
+
+**Example Blockchain Output**
+
+***
+
+
+
+### **getGroup**
+
+```js
+getGroup: (connect, contract, from, groupIndex)
+```
+
+This method is called to get the details of a group located by its index/location in the group array. 
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+1.	connect – The address of an access manager contract instance.
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.	uint groupIndex – The group index in the groups array.
+
+**Returns**
+
+1.	string name – The group name
+2.	uint goal – The groups’ funding goal.
+3.	uint biddersCount – The number of bidders in the group.
+4.	uint amountRaised – The total amount raised by bidders bids in the group.
+5.	Boolean hasReceivedTokensBack - A boolean value to indicate whether the loosing group has received a refund of their tokens.
+
+**Example Blockchain Output**
+
+***
+
+
+### **getPaidAmount**
+
+```js
+getPaidAmount: (connect, contract, from) 
+```
+
+This method is called to get the paid amount for crowdsale invoice.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+1.	connect – The address of an access manager contract instance.
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+
+**Returns**
+
+1.	uint paidAmount – The total invoice paid amount. 
+
+**Example Blockchain Output**
+
+***
+
+
+
+### **getWinnerGroupIndex**
+
+```js
+getWinnerGroupIndex: (connect, contract, from) 
+```
+
+This method is called on a crowdsale smart contract to get its crowdsale winner group index.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+1.	connect – The address of an access manager contract instance.
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+
+**Returns**
+
+1.	uint winnerGroupIndex – The index of the crowdsale winner group. 
+
+**Example Blockchain Output**
+
+***
