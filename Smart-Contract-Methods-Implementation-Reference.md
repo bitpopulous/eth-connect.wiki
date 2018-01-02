@@ -257,6 +257,10 @@ This method is called to get the current crowdsale status.
 
 Public
 
+**Type**
+
+Call/View
+
 **Conditions**
 
 none
