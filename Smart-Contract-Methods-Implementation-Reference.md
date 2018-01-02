@@ -243,3 +243,34 @@ none
 ```
 ***
 
+
+
+### **getStatus**
+
+```js
+getStatus: (connect, contract, from) 
+```
+
+This method is called to get the current crowdsale status.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+none
+
+**Parameters**
+1.	connect – The address of an access manager contract instance.
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+
+**Returns**
+
+1.	uint8 status – The crowdsale status. 
+
+**Example Blockchain Output**
+
+***
+
