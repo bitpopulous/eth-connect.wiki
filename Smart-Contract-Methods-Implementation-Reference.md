@@ -170,7 +170,6 @@ Crowdsale deadline reached.
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
-
 **Returns**
 
 Boolean – true/false
@@ -251,7 +250,7 @@ none
 getStatus: (connect, contract, from) 
 ```
 
-This method is called to get the current crowdsale status.
+This method is called to get the current crowdsale status. There are currently 6 possible statuses beginning from index 0 to 5 returned by this function: Pending, Open, Closed, WaitingForInvoicePayment, PaymentReceived, Completed. 
 
 **Accessibility**
 
@@ -276,6 +275,9 @@ none
 
 **Example Blockchain Output**
 
+BigNumber { s: 1, e: 0, c: [ 2 ] }
+
+Using the `.toNumber()` function on the output returns 2.
 ***
 
 
@@ -310,6 +312,10 @@ none
 1.	uint count – The total number of created groups in the crowdsale. 
 
 **Example Blockchain Output**
+
+BigNumber { s: 1, e: 0, c: [ 2 ] }
+
+Using the `.toNumber()` function on the output returns 2.
 
 ***
 
@@ -347,10 +353,15 @@ none
 2.	uint goal – The groups’ funding goal.
 3.	uint biddersCount – The number of bidders in the group.
 4.	uint amountRaised – The total amount raised by bidders bids in the group.
-5.	Boolean hasReceivedTokensBack - A boolean value to indicate whether the loosing group has received a refund of their tokens.
+5.	Boolean hasReceivedTokensBack - A boolean value to indicate whether the group has received a refund of their tokens.
 
 **Example Blockchain Output**
-
+[ 'test group',
+  BigNumber { s: 1, e: 2, c: [ 900 ] },
+  BigNumber { s: 1, e: 0, c: [ 2 ] },
+  BigNumber { s: 1, e: 2, c: [ 900 ] },
+  false ]
+The group name is 'test group'; funding goal is 900; the group has two bidders; it raised 900 to reach its funding goal and; has not received tokens back
 ***
 
 
