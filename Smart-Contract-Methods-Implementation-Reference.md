@@ -10,8 +10,8 @@ This wiki will include reference to smart contract method implementations within
 All smart contract function arguments that have type `bytes` - `bytes1-32` should be converted to `hex` before calling function.
 
 ##### Smart contract method types
-1.	Call/View – The address of an access manager contract instance.
-2.	Send – The address of a crowdSale.sol smart contract instance.
+1.	Call/View – these functions are used to view data and do not change blockchain state.
+2.	Send – these functions send transactions to the blockchain, alter its state and return transaction log and potential events from blockchain.
 
 
 
