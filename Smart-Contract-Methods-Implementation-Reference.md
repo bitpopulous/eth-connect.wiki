@@ -30,6 +30,34 @@ All smart contract function arguments that have type `bytes` - `bytes1-32` shoul
   * [getClosedNoBids()](#getclosednobids)
 
 
+
+* [Populous.sol](#populoussol)
+  * [setCM()](#setcm)
+  * [setDCM()](#setdcm)
+  * [createCurrency()](#createcurrency)
+  * [withdraw()](#withdraw)
+  * [mintTokens()](#minttokens-1)
+  * [destroyTokens()](#destroytokens)
+  * [transfer()](#transfer)
+  * [getLedgerEntry()](#getledgerentry)
+  * [getCurrency()](#getcurrency)
+  * [getCurrencySymbol()](#getcurrencysymbol)
+  * [createCrowdsale()](#createcrowdsale)
+  * [closeCrowdsale()](#closecrowdsale)
+  * [bid()](#bid)
+  * [initialBid()](#initialbid)
+  * [fundBeneficiary()](#fundbeneficiary)
+  * [refundLosingGroups()](#refundlosinggroups)
+  * [refundLosingGroupBidder()](#refundlosinggroupbidder)
+  * [invoicePaymentReceived()](#invoicepaymentreceived)
+  * [fundWinnerGroup()](#fundwinnergroup)
+  * [fundWinnerGroupBidder()](#fundwinnergroupbidder)
+  * [createDepositContract()](#createdepositcontract)
+  * [deposit()](#deposit)
+  * [releaseDeposit()](#releasedeposit)
+
+
+
 # **Crowdsale.sol**
 
 
