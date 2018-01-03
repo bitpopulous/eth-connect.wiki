@@ -401,6 +401,12 @@ none
 
 **Example Blockchain Output**
 
+```js
+BigNumber { s: 1, e: 3, c: [ 1000 ] }
+
+```
+Using the `.toNumber()` function on the output returns 1000.
+
 ***
 
 
@@ -435,5 +441,9 @@ none
 1.	uint winnerGroupIndex – The index of the crowdsale winner group. 
 
 **Example Blockchain Output**
+
+```js
+BigNumber { s: 1, e: 0, c: [ 0 ] }
+```
 
 ***
