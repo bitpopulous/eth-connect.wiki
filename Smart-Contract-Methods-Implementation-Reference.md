@@ -275,8 +275,9 @@ none
 
 **Example Blockchain Output**
 
+```js
 BigNumber { s: 1, e: 0, c: [ 2 ] }
-
+```
 Using the `.toNumber()` function on the output returns 2.
 ***
 
@@ -313,7 +314,9 @@ none
 
 **Example Blockchain Output**
 
+```js
 BigNumber { s: 1, e: 0, c: [ 2 ] }
+```
 
 Using the `.toNumber()` function on the output returns 2.
 
@@ -356,11 +359,13 @@ none
 5.	Boolean hasReceivedTokensBack - A boolean value to indicate whether the group has received a refund of their tokens.
 
 **Example Blockchain Output**
+```js
 [ 'test group',
   BigNumber { s: 1, e: 2, c: [ 900 ] },
   BigNumber { s: 1, e: 0, c: [ 2 ] },
   BigNumber { s: 1, e: 2, c: [ 900 ] },
   false ]
+```
 The group name is 'test group'; funding goal is 900; the group has two bidders; it raised 900 to reach its funding goal and; has not received tokens back
 ***
 
