@@ -506,7 +506,7 @@ msg.sender should be the same with the address of server
 **Parameters**
 
 1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
-2.	address contract – The address of a crowdSale.sol smart contract instance.
+2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.      address _crowdsaleManager - The wallet address of crowdsale manager to set.
 
@@ -544,7 +544,7 @@ msg.sender should be the same with the address of server
 **Parameters**
 
 1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
-2.	address contract – The address of a crowdSale.sol smart contract instance.
+2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.      address _depositContractsManager - The address of deposit contract manager to set.
 
@@ -583,7 +583,7 @@ msg.sender should be the same with the address of guardian.
 **Parameters**
 
 1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
-2.	address contract – The address of a crowdSale.sol smart contract instance.
+2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.	bytes32 _tokenName - The name of the new currency.
 5.	uint8 _decimalUnits - The number of decimals the currency has.
@@ -619,4 +619,69 @@ none
        event: 'EventNewCurrency',
        args: [Object] } ] }
 ```
+***
+
+
+
+
+### **withdraw**
+
+```js
+withdraw: (connect, contract, from, clientExternal, clientId, currency, amount)
+```
+
+Allows a token owner to withdraw from their wallet to another address.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of guardian.
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.      address clientExternal - The address to transfer withdrawn amount to.
+5.      bytes32 clientId - The client ID.
+6.      bytes32 currency - The cyrrency symbol, e.g., GBP.
+7.      uint amount - The amount of withdraw.
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0x6d1bfa81c4ad99dfa9955cf83fd3831e37aa752409f852c122a0924234ec8c1c',
+  receipt:
+   { transactionHash: '0x6d1bfa81c4ad99dfa9955cf83fd3831e37aa752409f852c122a0924234ec8c1c',
+     transactionIndex: 0,
+     blockHash: '0x876b11441e5b76d234e7281db2423edfac892defd3d4a31e7e049baeab42d4c1',
+     blockNumber: 511,
+     gasUsed: 103053,
+     cumulativeGasUsed: 103053,
+     contractAddress: null,
+     logs: [ [Object], [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 1,
+       transactionIndex: 0,
+       transactionHash: '0x6d1bfa81c4ad99dfa9955cf83fd3831e37aa752409f852c122a0924234ec8c1c',
+       blockHash: '0x876b11441e5b76d234e7281db2423edfac892defd3d4a31e7e049baeab42d4c1',
+       blockNumber: 511,
+       address: '0x21fcfc7bb65796f2db0ed92a99413fa96e3efe7e',
+       type: 'mined',
+       event: 'EventWithdrawal',
+       args: [Object] } ] }
+ ```
+
 ***
