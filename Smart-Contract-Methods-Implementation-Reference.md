@@ -649,10 +649,6 @@ msg.sender should be the same with the address of guardian.
 1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
-4.      address clientExternal - The address to transfer withdrawn amount to.
-5.      bytes32 clientId - The client ID.
-6.      bytes32 currency - The currency symbol, e.g., GBP.
-7.      uint amount - The amount to withdraw
 
 
 **Returns**
