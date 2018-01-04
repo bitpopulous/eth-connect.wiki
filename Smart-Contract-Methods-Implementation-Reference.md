@@ -19,6 +19,12 @@ All smart contract function arguments that have type `bytes` - `bytes1-32` shoul
             gas: 3000000,
         })
 ```
+4. Big Number - some smart contract functions return type uint which is received in web3 in [Big Number](https://github.com/ethereum/wiki/wiki/JavaScript-API#a-note-on-big-numbers-in-web3js) format. E.g., 
+```js
+BigNumber { s: 1, e: 0, c: [ 2 ] }
+```
+Using the `.toNumber()` function on the output above returns 2.
+
 
 
 ##### Table of Contents  
@@ -495,7 +501,7 @@ BigNumber { s: 1, e: 0, c: [ 0 ] }
 setCM: (connect, contract, from, _crowdsaleManager)
 ```
 
-Sets the crowdsale manager contract address.
+Sets the crowdsale manager smart contract address.
 
 **Accessibility**
 
@@ -533,7 +539,7 @@ none
 setDCM: (connect, contract, from, _depositContractsManager)
 ```
 
-Sets the deposit contract manager contract address.
+Sets the deposit contracts manager smart contract address.
 
 **Accessibility**
 
@@ -888,3 +894,42 @@ none
 
 
 
+### **getLedgerEntry**
+
+```js
+getLedgerEntry: (connect, contract, from, currency, accountId)
+```
+
+Gets a ledger entry. The balance of a particular currency for a specified accountId.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 currency - The currency for transaction.
+5. bytes32 accountId - The entry id.
+
+**Returns**
+
+1. uint - The currency amount linked to the accountId on the internal currency ledger.
+
+**Example Blockchain Output**
+
+```js
+BigNumber { s: 1, e: 2, c: [ 470 ] }
+ ```
+
+***
