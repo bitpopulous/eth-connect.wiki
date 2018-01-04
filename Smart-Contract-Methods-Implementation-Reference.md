@@ -292,6 +292,22 @@ none
        event: 'EventCrowdsaleClosed',
        args: [Object] } ] }
 ```
+
+Example output log with event arguments:
+
+```js
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0xf0937e7a4b5350a734bf9e8124c49fc03a9aa6b8c4478dc122c1c090ab217f29',
+  blockHash: '0xd575745a5834e72f06af5cc7b8321ebc51f8a443e3307794e3ff9f6aa7c74c06',
+  blockNumber: 1089,
+  address: '0x5938b520fc1b7fb6a18283e068b606585e3ffeb4',
+  type: 'mined',
+  event: 'EventCrowdsaleClosed',
+  args: { reasonCode: BigNumber { s: 1, e: 0, c: [Array] } } }
+```
+
+
 ***
 
 
@@ -643,6 +659,26 @@ none
        event: 'EventNewCurrency',
        args: [Object] } ] }
 ```
+
+
+Example output log with event arguments:
+
+```js
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0x8c87009628ebdce36bba24db233361d80048179d362365dd23c6abf56d57191f',
+  blockHash: '0xbf3dd9c2ea828941a886fe52b97014682f9ec2750d5edfedb7a12292c05dc18d',
+  blockNumber: 1077,
+  address: '0x61b837a56ac4bf4344d29748c9b72c1659909515',
+  type: 'mined',
+  event: 'EventNewCurrency',
+  args:
+   { tokenName: '0x47425020506f6b656e7300000000000000000000000000000000000000000000',
+     decimalUnits: BigNumber { s: 1, e: 0, c: [Array] },
+     tokenSymbol: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     addr: '0xe7d69fba85b055623fda0ae4c4281f2cce65fc9a' } }
+
+```
 ***
 
 
@@ -708,6 +744,24 @@ none
        args: [Object] } ] }
  ```
 
+
+Example output log with event arguments:
+
+```js
+{ logIndex: 1,
+  transactionIndex: 0,
+  transactionHash: '0xaed51c71aff328a4c617fe5a8d19b72ba0ecd83dd3dd611cb404cda7a78a1839',
+  blockHash: '0xc0481be650aa9612a4f5fcc1be498a53ddc61c52a912cc70c2e589c125883b57',
+  blockNumber: 1109,
+  address: '0xa91e5f54c5502daf463703c767e41ce96518f44e',
+  type: 'mined',
+  event: 'EventWithdrawal',
+  args:
+   { to: '0x6e55ae486d6aab00b968b172deeebb898a70fa4d',
+     clientId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     currency: '0x5553440000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 0, c: [Array] } } }
+```
 ***
 
 
@@ -771,6 +825,23 @@ msg.sender should be the same with the address of guardian.
        event: 'EventMintTokens',
        args: [Object] } ] }
  ```
+
+Example output log with event arguments:
+
+
+```js
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0xb68c7774fad6b6cf2c6d04a0b761d776a59f56630164af65c0742c74e44b62fa',
+  blockHash: '0xa50e325ca534a13944ac3497f534d945feff869ff8df717f4e1dd2373cf17ca5',
+  blockNumber: 1132,
+  address: '0x02425027c2363fc494fc27301182aa1d554e105e',
+  type: 'mined',
+  event: 'EventMintTokens',
+  args:
+   { currency: '0x5553440000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 3, c: [Array] } } }
+```
 
 ***
 
@@ -836,6 +907,22 @@ msg.sender should be the same with the address of guardian.
        args: [Object] } ] }
  ```
 
+Example output log with event arguments:
+
+
+```js
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0xb68c7774fad6b6cf2c6d04a0b761d776a59f56630164af65c0742c74e44b62fa',
+  blockHash: '0xa50e325ca534a13944ac3497f534d945feff869ff8df717f4e1dd2373cf17ca5',
+  blockNumber: 1132,
+  address: '0x02425027c2363fc494fc27301182aa1d554e105e',
+  type: 'mined',
+  event: 'EventMintTokens',
+  args:
+   { currency: '0x5553440000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 3, c: [Array] } } }
+```
 ***
 
 
@@ -900,6 +987,24 @@ none
        type: 'mined',
        event: 'EventInternalTransfer',
        args: [Object] } ] }
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0x039e4b7e7b2c6f9a59f8a857015fcbcf13b86f7af7e67661825fcc6e6851f995',
+  blockHash: '0x0264d93ab65911e815f5ad2fb745aea07336772c3202d2329ea74c9cb9a4c7d0',
+  blockNumber: 1160,
+  address: '0xe11682190c63d2f5eee3b7014181fbe500235beb',
+  type: 'mined',
+  event: 'EventInternalTransfer',
+  args:
+   { currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     fromId: '0x506f70756c6f7573000000000000000000000000000000000000000000000000',
+     toId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
  ```
 
 ***
@@ -1110,6 +1215,20 @@ none
        args: [Object] } ] }
  ```
 
+
+ Example output log with event arguments:
+
+ ```js
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0x6d14aba0e52703958c60647c6e63c7cfe21af6105b179e38c945715a01c0e831',
+  blockHash: '0xf6576d52de514fc033d95dce838dcd5dc54cb67a701a78daf3898344ae11e4a4',
+  blockNumber: 1192,
+  address: '0x309515848c7cd081206359df586cf0978c8c5a31',
+  type: 'mined',
+  event: 'EventNewCrowdsale',
+  args: { crowdsale: '0xb04be65cb35384c5f76f3d0e2f5ab65a9a02f701' } }
+ ```
 ***
 
 
@@ -1231,6 +1350,31 @@ Send
        args: [Object] } ] }
  ```
 
+
+Example output log with event arguments:
+
+```js
+{ logIndex: 3,
+  transactionIndex: 0,
+  transactionHash: '0x29e00be0ea0c96424cdcac8e8e8d57741b46b85863b4a13ab5d57993e1554b29',
+  blockHash: '0xe421bb7a081129c5a1f54864900bd06ea9f71abcf800adba5bf9c6b91b4c4f5e',
+  blockNumber: 1223,
+  address: '0xde19dbaa78258d911e97e42a808736b894d6a206',
+  type: 'mined',
+  event: 'EventInternalTransfer',
+  args:
+   { currency: '0x4555520000000000000000000000000000000000000000000000000000000000',
+     fromId: '0x4200000000000000000000000000000000000000000000000000000000000000',
+     toId: '0x506f70756c6f7573000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
+crowdsale status 2
+groups count BigNumber { s: 1, e: 0, c: [ 2 ] }
+group details [ 'test group',
+  BigNumber { s: 1, e: 2, c: [ 900 ] },
+  BigNumber { s: 1, e: 0, c: [ 2 ] },
+  BigNumber { s: 1, e: 2, c: [ 900 ] },
+  false ]
+```
 ***
 
 
@@ -1297,5 +1441,24 @@ Send
        event: 'EventInternalTransfer',
        args: [Object] } ] }
  ```
+
+ Example output log with event arguments:
+
+```js
+{ logIndex: 2,
+  transactionIndex: 0,
+  transactionHash: '0x209116ae40a7009d46c3bc3612c29694a28219a772ab4013d4393137be4b2682',
+  blockHash: '0xa9dcc694ee008eccceaa7a362372af97dcefdac4c67ccc2d08af2a2cc4426fd9',
+  blockNumber: 1247,
+  address: '0x48a090de443d4ff1a8db0b6516411c99aacfc383',
+  type: 'mined',
+  event: 'EventInternalTransfer',
+  args:
+   { currency: '0x4555520000000000000000000000000000000000000000000000000000000000',
+     fromId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     toId: '0x506f70756c6f7573000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
+
+```
 
 ***
