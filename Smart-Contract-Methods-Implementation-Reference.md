@@ -1111,3 +1111,191 @@ none
  ```
 
 ***
+
+
+
+
+### **closeCrowdsale**
+
+```js
+closeCrowdsale: (connect, contract, from, crowdsaleAddr)
+```
+
+This method closes an open crowdsale.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of server
+
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The address of crowdsale to close
+
+**Returns**
+
+1. bool - A boolean value to indicate(True/False) whether the contract is succeeded or not
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0x0e155c4ca822d6adcba324e63fad34790664dd6a58d1c5f7a095bac6b5ffe275',
+  receipt:
+   { transactionHash: '0x0e155c4ca822d6adcba324e63fad34790664dd6a58d1c5f7a095bac6b5ffe275',
+     transactionIndex: 0,
+     blockHash: '0x497a26b1d875dd431fb00a67b706d51f3f3ec6fa108f17b1740fcf393843df0d',
+     blockNumber: 952,
+     gasUsed: 37684,
+     cumulativeGasUsed: 37684,
+     contractAddress: null,
+     logs: [ [Object] ],
+     status: 1 },
+  logs: [] }
+```
+Status can be verified as closed by calling the public variable status in `crowdsale.sol` contract (e.g., `Crowdsale.at(crowdsale).status.call()`) which returns a closed state out of 6 states (Pending, Open, Closed, WaitingForInvoicePayment, PaymentReceived, Completed - from 0 to 5):
+`BigNumber { s: 1, e: 0, c: [ 2 ] }`
+
+***
+
+
+
+### **bid**
+
+```js
+bid: (connect, contract, from, crowdsaleAddr, groupIndex, bidderId, name, value)
+```
+
+Allows a bidder to place a bid in an invoice crowdsale.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+1. msg.sender should be the same with the address of server.
+2. Crowdsale must still be in an Open state and dead line not reached or passed.
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The address of the crowdsale contract.
+5. uint groupIndex - The index/location of a group in a set of groups.
+6. bytes32 bidderId - The bidder id/location in a set of bidders.
+7. string name - The bidder name.
+8. uint value - The bid value.
+**Returns**
+
+1. bool - A boolean value to indicate(True/False) whether the method call succeeded or not.
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0x506934bd9410c642badf9678f02fed3dc53b3da10d6f6acfe812d82eb3b4328b',
+  receipt:
+   { transactionHash: '0x506934bd9410c642badf9678f02fed3dc53b3da10d6f6acfe812d82eb3b4328b',
+     transactionIndex: 0,
+     blockHash: '0x17927a5b62db49f2177ec796d82e8a14664696c035f3a72d648dcdc12ac84f2c',
+     blockNumber: 980,
+     gasUsed: 242415,
+     cumulativeGasUsed: 242415,
+     contractAddress: null,
+     logs: [ [Object], [Object], [Object], [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 3,
+       transactionIndex: 0,
+       transactionHash: '0x506934bd9410c642badf9678f02fed3dc53b3da10d6f6acfe812d82eb3b4328b',
+       blockHash: '0x17927a5b62db49f2177ec796d82e8a14664696c035f3a72d648dcdc12ac84f2c',
+       blockNumber: 980,
+       address: '0xb81c69208bafd07fbf28b205bfb8dfca1acf7558',
+       type: 'mined',
+       event: 'EventInternalTransfer',
+       args: [Object] } ] }
+ ```
+
+***
+
+
+
+### **initialBid**
+
+```js
+initialBid: (connect, contract, from, crowdsaleAddr, groupName, goal, bidderId, name, value)
+```
+
+Allows a first time bidder to create a new group if they do not already belong to a group and place an initial bid. This function will create a bidding group and call the bid() function to place bid.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+1. msg.sender should be the same with the address of server.
+2. Crowdsale must still be in an Open state and dead line not reached or passed.
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The address of the crowdsale contract.
+5. string groupName - The name of the new investor group to be created.
+6. uint goal - The group funding goal.
+7. bytes32 bidderId - The bidder id/location in a set of bidders.
+8. string name - The bidder name.
+9. uint value - The bid value.
+
+**Returns**
+
+1. bool - A boolean value to indicate(True/False) whether the method call succeeded or not.
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0xfab8d570db93fd6334c2b66a803c5a8d898d775b80d467d4cfc8e4ee39663d63',
+  receipt:
+   { transactionHash: '0xfab8d570db93fd6334c2b66a803c5a8d898d775b80d467d4cfc8e4ee39663d63',
+     transactionIndex: 0,
+     blockHash: '0x1ee4bdc0fa0f74298b961d507ca4468a3dab9ef53263bb7cfbb587056e1f4540',
+     blockNumber: 1058,
+     gasUsed: 313374,
+     cumulativeGasUsed: 313374,
+     contractAddress: null,
+     logs: [ [Object], [Object], [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 2,
+       transactionIndex: 0,
+       transactionHash: '0xfab8d570db93fd6334c2b66a803c5a8d898d775b80d467d4cfc8e4ee39663d63',
+       blockHash: '0x1ee4bdc0fa0f74298b961d507ca4468a3dab9ef53263bb7cfbb587056e1f4540',
+       blockNumber: 1058,
+       address: '0x5264cac698dd3fa76b0c1f8f26259c889b38dfc5',
+       type: 'mined',
+       event: 'EventInternalTransfer',
+       args: [Object] } ] }
+ ```
+
+***
