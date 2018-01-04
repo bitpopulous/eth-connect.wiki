@@ -908,7 +908,7 @@ Public
 
 **Type**
 
-Send
+Call/View
 
 **Conditions**
 
@@ -931,5 +931,97 @@ none
 ```js
 BigNumber { s: 1, e: 2, c: [ 470 ] }
  ```
+
+***
+
+
+
+
+
+### **getCurrency**
+
+```js
+getCurrency: (connect, contract, from, currency)
+```
+
+Gets a currency address for a created currency.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 currency - The currency for transaction.
+
+**Returns**
+
+1. address - The currency address.
+
+**Example Blockchain Output**
+
+```js
+0x92198c325936ba7ec7d502144311e9212f83ada3
+ ```
+
+***
+
+
+
+
+### **getCurrencySymbol**
+
+```js
+getCurrencySymbol: (connect, contract, from, currency)
+```
+
+Gets the currency symbol of a currency.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address currency - The address of currency.
+
+**Returns**
+
+1. bytes32 - The currency sybmol, e.g., GBP.
+
+**Example Blockchain Output**
+```js
+0x524e440000000000000000000000000000000000000000000000000000000000
+ ```
+
+This is a hex string which can be converted using web3 functions. E.g., 
+ ```js
+web3.toAscii("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420") 
+```
+"MarketPay.io is deploying Smart "
+ 
+
 
 ***
