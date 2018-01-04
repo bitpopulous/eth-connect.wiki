@@ -83,7 +83,7 @@ Crowdsale deadline reached and no bids.
 
 **Parameters**
 
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
@@ -120,7 +120,7 @@ Crowdsale deadline reached with no bids.
 
 **Parameters**
 
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
@@ -158,7 +158,7 @@ Crowdsale deadline reached.
 
 **Parameters**
 
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
@@ -194,7 +194,7 @@ Crowdsale deadline reached.
 
 **Parameters**
 
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
@@ -234,7 +234,7 @@ The msg.sender address must be = _server address set in AccessManager.sol smart 
 
 **Parameters**
 
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.	uint _groupIndex - The selected index/location of the group in the groups array.
@@ -293,7 +293,7 @@ Call/View
 none
 
 **Parameters**
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
@@ -332,7 +332,7 @@ Call/View
 none
 
 **Parameters**
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
@@ -373,7 +373,7 @@ Call/View
 none
 
 **Parameters**
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.	uint groupIndex – The group index in the groups array.
@@ -419,7 +419,7 @@ Call/View
 none
 
 **Parameters**
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
@@ -460,7 +460,7 @@ Call/View
 none
 
 **Parameters**
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 
@@ -505,7 +505,7 @@ msg.sender should be the same with the address of server
 
 **Parameters**
 
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.      address _crowdsaleManager - The wallet address of crowdsale manager to set.
@@ -543,7 +543,7 @@ msg.sender should be the same with the address of server
 
 **Parameters**
 
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.      address _depositContractsManager - The address of deposit contract manager to set.
@@ -582,7 +582,7 @@ msg.sender should be the same with the address of guardian.
 
 **Parameters**
 
-1.	connect – The address of an access manager contract instance.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.	bytes32 _tokenName - The name of the new currency.
