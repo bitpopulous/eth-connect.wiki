@@ -89,7 +89,7 @@ Crowdsale deadline reached and no bids.
 
 **Returns**
 
-Boolean – true/false if deadline reached and no bids
+1. bool – A boolean value true/false if deadline reached and no bids
 
 **Example Blockchain Output**
 
@@ -127,7 +127,7 @@ Crowdsale deadline reached with no bids.
 
 **Returns**
 
-Boolean – true/false
+1. bool - A boolean value indicating true/false.
 
 **Example Blockchain Output**
 
@@ -165,7 +165,7 @@ Crowdsale deadline reached.
 
 **Returns**
 
-Boolean – true/false
+1. bool - A boolean value indicating true/false.
 
 **Example Blockchain Output**
 
@@ -200,7 +200,7 @@ Crowdsale deadline reached.
 
 **Returns**
 
-Boolean – true/false
+1. bool - A boolean value indicating true/false.
 
 **Example Blockchain Output**
 
@@ -649,7 +649,10 @@ msg.sender should be the same with the address of guardian.
 1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
 2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
-4. address clientExternal
+4. address clientExternal - The address to transfer withdrawn amount to.
+5. bytes32 clientId - The client ID.
+6. bytes32 currency - The currency symbol, e.g., GBP.
+7. uint amount - The amount to withdraw.
 
 **Returns**
 
@@ -682,3 +685,68 @@ none
  ```
 
 ***
+
+
+
+
+### **mintTokens**
+
+```js
+mintTokens: (connect, contract, from, currency, amount)
+```
+
+Mints/Generates a specified amount of tokens. The method calls '_mintTokens' and uses a modifier from withAccessManager contract to only permit populous to use it.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of guardian.
+
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 currency - The related currency to mint.
+5. uint amount - The amount of tokens to create.
+
+**Returns**
+
+1. bool - A boolean value to indicate(True/False) whether the transaction is successful or not.
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0x65e0369c55abb696c52091b14f1620b5821811a51888171197c142c51f694f50',
+  receipt:
+   { transactionHash: '0x65e0369c55abb696c52091b14f1620b5821811a51888171197c142c51f694f50',
+     transactionIndex: 0,
+     blockHash: '0xe5c20bd59b8e353520f0754abd1c63c483ee349e6e3d4fa96c8ae5589eef41ef',
+     blockNumber: 534,
+     gasUsed: 47627,
+     cumulativeGasUsed: 47627,
+     contractAddress: null,
+     logs: [ [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0x65e0369c55abb696c52091b14f1620b5821811a51888171197c142c51f694f50',
+       blockHash: '0xe5c20bd59b8e353520f0754abd1c63c483ee349e6e3d4fa96c8ae5589eef41ef',
+       blockNumber: 534,
+       address: '0x2a150f661083aa35fe00cb4457175bd8380aa481',
+       type: 'mined',
+       event: 'EventMintTokens',
+       args: [Object] } ] }
+ ```
+
+***
+
