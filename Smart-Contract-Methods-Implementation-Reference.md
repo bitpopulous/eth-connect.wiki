@@ -585,7 +585,9 @@ msg.sender should be the same with the address of guardian.
 1.	connect – The address of an access manager contract instance.
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
-
+4.	bytes32 _tokenName - The name of the new currency.
+5.	uint8 _decimalUnits - The number of decimals the currency has.
+6.	bytes32 _tokenSymbol - The currency symbol, e.g, GBP.
 
 
 **Returns**
