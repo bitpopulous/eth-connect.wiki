@@ -596,6 +596,7 @@ none
 
 **Example Blockchain Output**
 
+```js
 { logIndex: 0,
   transactionIndex: 0,
   transactionHash: '0xc92faec79377ce414881c5ef08047fb91695cf6c8ba00b775d4c2739328a55c2',
@@ -609,5 +610,5 @@ none
      decimalUnits: BigNumber { s: 1, e: 0, c: [Array] },
      tokenSymbol: '0x5553440000000000000000000000000000000000000000000000000000000000',
      addr: '0xa95963571ce918a1495f0b786d56c608f9c7f3ae' } }
-
+```
 ***
