@@ -475,3 +475,139 @@ BigNumber { s: 1, e: 0, c: [ 0 ] }
 ```
 
 ***
+
+
+
+
+# **Populous.sol**
+
+
+
+### **setCM**
+
+```js
+setCM: (connect, contract, from, _crowdsaleManager)
+```
+
+Sets the crowdsale manager address.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of server
+
+**Parameters**
+
+1.	connect – The address of an access manager contract instance.
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.      address _crowdsaleManager - The wallet address of crowdsale manager to set.
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+none
+
+***
+
+
+### **setDCM**
+
+```js
+setDCM: (connect, contract, from, _depositContractsManager)
+```
+
+Sets the crowdsale manager address.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of server
+
+**Parameters**
+
+1.	connect – The address of an access manager contract instance.
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.      address _depositContractsManager - The address of deposit contract manager to set.
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+none
+
+***
+
+
+
+### **createCurrency**
+
+```js
+createCurrency: (connect, contract, from, _tokenName, _decimalUnits, _tokenSymbol)
+```
+
+This method is called when we want to create a new token/currency in ledger.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of guardian.
+
+**Parameters**
+
+1.	connect – The address of an access manager contract instance.
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.      bytes32 _tokenName - The name of the currency.
+5.      uint8 _decimalUnits - The number of decimals the currency has.
+6.      bytes32 _tokenSymbol - The cyrrency symbol, e.g, GBP.
+
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0xc92faec79377ce414881c5ef08047fb91695cf6c8ba00b775d4c2739328a55c2',
+  blockHash: '0xecb5dc671fb4f878579b3c13ea7afd91f1ceeeb510ed0d0578791b44a2e6cbdf',
+  blockNumber: 452,
+  address: '0xdb48edd7d2cb7eeea3da1ff2f7a29608d07a3feb',
+  type: 'mined',
+  event: 'EventNewCurrency',
+  args:
+   { tokenName: '0x55534420506f6b656e7300000000000000000000000000000000000000000000',
+     decimalUnits: BigNumber { s: 1, e: 0, c: [Array] },
+     tokenSymbol: '0x5553440000000000000000000000000000000000000000000000000000000000',
+     addr: '0xa95963571ce918a1495f0b786d56c608f9c7f3ae' } }
+
+***
