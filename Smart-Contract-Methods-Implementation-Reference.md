@@ -495,7 +495,7 @@ BigNumber { s: 1, e: 0, c: [ 0 ] }
 setCM: (connect, contract, from, _crowdsaleManager)
 ```
 
-Sets the crowdsale manager address.
+Sets the crowdsale manager contract address.
 
 **Accessibility**
 
@@ -533,7 +533,7 @@ none
 setDCM: (connect, contract, from, _depositContractsManager)
 ```
 
-Sets the crowdsale manager address.
+Sets the deposit contract manager contract address.
 
 **Accessibility**
 
@@ -885,3 +885,6 @@ none
  ```
 
 ***
+
+
+
