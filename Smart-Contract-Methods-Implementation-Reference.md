@@ -585,9 +585,7 @@ msg.sender should be the same with the address of guardian.
 1.	connect – The address of an access manager contract instance.
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
-4.      bytes32 _tokenName - The name of the currency.
-5.      uint8 _decimalUnits - The number of decimals the currency has.
-6.      bytes32 _tokenSymbol - The cyrrency symbol, e.g, GBP.
+
 
 
 **Returns**
@@ -597,18 +595,26 @@ none
 **Example Blockchain Output**
 
 ```js
-{ logIndex: 0,
-  transactionIndex: 0,
-  transactionHash: '0xc92faec79377ce414881c5ef08047fb91695cf6c8ba00b775d4c2739328a55c2',
-  blockHash: '0xecb5dc671fb4f878579b3c13ea7afd91f1ceeeb510ed0d0578791b44a2e6cbdf',
-  blockNumber: 452,
-  address: '0xdb48edd7d2cb7eeea3da1ff2f7a29608d07a3feb',
-  type: 'mined',
-  event: 'EventNewCurrency',
-  args:
-   { tokenName: '0x55534420506f6b656e7300000000000000000000000000000000000000000000',
-     decimalUnits: BigNumber { s: 1, e: 0, c: [Array] },
-     tokenSymbol: '0x5553440000000000000000000000000000000000000000000000000000000000',
-     addr: '0xa95963571ce918a1495f0b786d56c608f9c7f3ae' } }
+{ tx: '0xe5125f86bffd573eaa46a7b629fa551eca155375f8f65dfa121128913a2d6f15',
+  receipt:
+   { transactionHash: '0xe5125f86bffd573eaa46a7b629fa551eca155375f8f65dfa121128913a2d6f15',
+     transactionIndex: 0,
+     blockHash: '0x5ac9f1a412830de91d1fb0ebffc156d726a08cf52805a3e92d7945c7ff7f033a',
+     blockNumber: 479,
+     gasUsed: 924913,
+     cumulativeGasUsed: 924913,
+     contractAddress: null,
+     logs: [ [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0xe5125f86bffd573eaa46a7b629fa551eca155375f8f65dfa121128913a2d6f15',
+       blockHash: '0x5ac9f1a412830de91d1fb0ebffc156d726a08cf52805a3e92d7945c7ff7f033a',
+       blockNumber: 479,
+       address: '0x4001136d626561e3ef0a1d8bc6843840ac48e609',
+       type: 'mined',
+       event: 'EventNewCurrency',
+       args: [Object] } ] }
 ```
 ***
