@@ -1145,7 +1145,7 @@ msg.sender should be the same with the address of server
 
 **Returns**
 
-1. bool - A boolean value to indicate(True/False) whether the contract is succeeded or not
+1. bool - A boolean value to indicate(True/False) whether the transaction is successful or not
 
 **Example Blockchain Output**
 
