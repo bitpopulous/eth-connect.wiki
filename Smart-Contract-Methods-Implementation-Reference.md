@@ -36,7 +36,7 @@ can be used to convert this to a readable String. E.g.,
 ```js 
 web3.toUtf8("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420")
 ``` 
-= "MarketPay.io is deploying Smart "
+converts to "MarketPay.io is deploying Smart "
 
 
 ##### Table of Contents  
