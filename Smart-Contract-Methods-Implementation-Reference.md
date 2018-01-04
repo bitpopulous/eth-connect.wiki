@@ -651,7 +651,7 @@ msg.sender should be the same with the address of guardian.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4.      address clientExternal - The address to transfer withdrawn amount to.
 5.      bytes32 clientId - The client ID.
-6.      bytes32 currency - The cyrrency symbol, e.g., GBP.
+6.      bytes32 currency - The currency symbol, e.g., GBP.
 7.      uint amount - The amount of withdraw.
 
 **Returns**
