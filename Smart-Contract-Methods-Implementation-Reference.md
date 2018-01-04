@@ -750,3 +750,132 @@ msg.sender should be the same with the address of guardian.
 
 ***
 
+
+
+
+### **destroyTokens**
+
+```js
+destroyTokens: (connect, contract, from, currency, amount)
+```
+
+ Destroys a specified amount of tokens. The method uses a modifier from withAccessManager contract to only permit token guardian to use it.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of guardian.
+
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 currency - The related currency to destroy.
+5. uint amount - The amount of tokens to destroy.
+
+**Returns**
+
+1. bool - A boolean value to indicate(True/False) whether the transaction is successful or not.
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0x65e0369c55abb696c52091b14f1620b5821811a51888171197c142c51f694f50',
+  receipt:
+   { transactionHash: '0x65e0369c55abb696c52091b14f1620b5821811a51888171197c142c51f694f50',
+     transactionIndex: 0,
+     blockHash: '0xe5c20bd59b8e353520f0754abd1c63c483ee349e6e3d4fa96c8ae5589eef41ef',
+     blockNumber: 534,
+     gasUsed: 47627,
+     cumulativeGasUsed: 47627,
+     contractAddress: null,
+     logs: [ [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0x65e0369c55abb696c52091b14f1620b5821811a51888171197c142c51f694f50',
+       blockHash: '0xe5c20bd59b8e353520f0754abd1c63c483ee349e6e3d4fa96c8ae5589eef41ef',
+       blockNumber: 534,
+       address: '0x2a150f661083aa35fe00cb4457175bd8380aa481',
+       type: 'mined',
+       event: 'EventDestroyTokens',
+       args: [Object] } ] }
+ ```
+
+***
+
+
+
+
+### **transfer**
+
+```js
+transfer: (connect, contract, from, currency, from, to, amount)
+```
+
+Calls the `_transfer` method to make a transfer on the internal ledger.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of server.
+
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 currency - The currency for transfer.
+5. bytes32 from - The client to debit.
+6. bytes32 to - The client to credit
+7. uint amount - The amount to transfer.
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0x38a95b17c2fd2ecc5cdb6db14977535b1cdbfb9582d4242dcb14213f45e22239',
+  receipt:
+   { transactionHash: '0x38a95b17c2fd2ecc5cdb6db14977535b1cdbfb9582d4242dcb14213f45e22239',
+     transactionIndex: 0,
+     blockHash: '0x13638d9870968e3fe1e23ffe91cc5854c55daa9394a3af2a38b2d461fb52eb10',
+     blockNumber: 701,
+     gasUsed: 54275,
+     cumulativeGasUsed: 54275,
+     contractAddress: null,
+     logs: [ [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0x38a95b17c2fd2ecc5cdb6db14977535b1cdbfb9582d4242dcb14213f45e22239',
+       blockHash: '0x13638d9870968e3fe1e23ffe91cc5854c55daa9394a3af2a38b2d461fb52eb10',
+       blockNumber: 701,
+       address: '0x6452ef71f480aa79cfa8b0c69626f0a01400d5cb',
+       type: 'mined',
+       event: 'EventInternalTransfer',
+       args: [Object] } ] }
+ ```
+
+***
