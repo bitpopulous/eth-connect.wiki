@@ -12,7 +12,13 @@ All smart contract function arguments that have type `bytes` - `bytes1-32` shoul
 ##### Smart contract method types
 1.	Call/View – these functions are used to view data and do not change blockchain state.
 2.	Send – these functions send transactions to the blockchain, alter its state and return transaction log and potential events from blockchain.
-
+3. Gas costs - send functions require gas to call the function on the smart contract. e.g., 
+```js 
+.send({
+            from: from,
+            gas: 3000000,
+        })
+```
 
 
 ##### Table of Contents  
