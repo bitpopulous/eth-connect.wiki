@@ -1037,3 +1037,77 @@ web3.toAscii("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420
 
 
 ***
+
+
+
+
+
+
+### **createCrowdsale**
+
+```js
+createCrowdsale: (connect, contract, from, _currencySymbol, _borrowerId, _invoiceId, _invoiceNumber, _invoiceAmount, _fundingGoal, _platformTaxPercent, _signedDocumentIPFSHash)
+```
+
+Creates a new Crowdsale contract instance for an invoice crowdsale.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+1. msg.sender should be the same with the address of server
+
+2. invoice Id and Number should not have been used in a previous crowdsale.
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 _currencySymbol - The currency symbol, e.g., GBP.
+5. bytes32 _borrowerId - The unique borrower ID.
+6. bytes32 _invoiceId - The unique invoice ID.
+7. string _invoiceNumber - The unique invoice number.
+8. uint _invoiceAmount - The invoice amount.
+9. uint _fundingGoal - The funding goal of the borrower.
+10. uint _platformTaxPercent - The percentage charged by the platform.
+11. string_signedDocumentIPFSHash - The hash of related invoice documentation saved on IPFS.
+
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0xbf269b83bb846b936545628c5d0ce5ae055bfdf5fd9f13025378f469565b6f45',
+  receipt:
+   { transactionHash: '0xbf269b83bb846b936545628c5d0ce5ae055bfdf5fd9f13025378f469565b6f45',
+     transactionIndex: 0,
+     blockHash: '0xc1fa9a2bd4cc79d4ad4bb176516fb7e0e5f4acf58659d6be6582984b2e897475',
+     blockNumber: 787,
+     gasUsed: 2383877,
+     cumulativeGasUsed: 2383877,
+     contractAddress: null,
+     logs: [ [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0xbf269b83bb846b936545628c5d0ce5ae055bfdf5fd9f13025378f469565b6f45',
+       blockHash: '0xc1fa9a2bd4cc79d4ad4bb176516fb7e0e5f4acf58659d6be6582984b2e897475',
+       blockNumber: 787,
+       address: '0x442da029718dbe13a675d84061eac514ab87eb0e',
+       type: 'mined',
+       event: 'EventNewCrowdsale',
+       args: [Object] } ] }
+ ```
+
+***
