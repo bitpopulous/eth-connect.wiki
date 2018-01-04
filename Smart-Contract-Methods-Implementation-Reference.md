@@ -1,6 +1,6 @@
 Welcome to the eth-connect smart contracts wiki!
 
-This wiki will include reference to smart contract method implementations within the library and their example Ethereum blockchain output when the methods interacted with.
+This wiki includes reference to smart contract method implementations within the library and their example Ethereum blockchain output when the methods interacted with.
 
 **Note**:
 
