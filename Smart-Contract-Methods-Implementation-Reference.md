@@ -25,7 +25,8 @@ BigNumber { s: 1, e: 0, c: [ 2 ] }
 ```
 Using the `.toNumber()` function on the output above returns 2.
 
-5. hexString - some smart contract functions return type bytes32 - For example, `getCurrencySymbol` returns the bytes32 currency symbol, e.g., GBP as hexString. The web3 functions  ```js web3.toAscii(hexString) ```  ```js web3.toUtf8(hexString) ``` can be used to convert this to a readable String. E.g., ```js web3.toUtf8("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420")``` = "MarketPay.io is deploying Smart "
+5. hexString - some smart contract functions return type bytes32 - For example, `getCurrencySymbol` returns the bytes32 currency symbol, e.g., GBP as hexString. The web3 functions  ```js web3.toAscii(hexString) ```  ```js web3.toUtf8(hexString) ``` can be used to convert this to a readable String. E.g., 
+```js web3.toUtf8("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420")``` = "MarketPay.io is deploying Smart "
 
 
 ##### Table of Contents  
