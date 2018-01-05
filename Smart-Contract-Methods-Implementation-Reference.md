@@ -341,10 +341,7 @@ none
 
 **Example Blockchain Output**
 
-```js
-BigNumber { s: 1, e: 0, c: [ 2 ] }
-```
-Using the `.toNumber()` function on the output returns 2.
+'2'
 ***
 
 
@@ -380,9 +377,7 @@ none
 
 **Example Blockchain Output**
 
-```js
-BigNumber { s: 1, e: 0, c: [ 2 ] }
-```
+'2'
 
 Using the `.toNumber()` function on the output returns 2.
 
@@ -467,12 +462,7 @@ none
 
 **Example Blockchain Output**
 
-```js
-BigNumber { s: 1, e: 3, c: [ 1000 ] }
-
-```
-Using the `.toNumber()` function on the output returns 1000.
-
+'1000'
 ***
 
 
@@ -508,9 +498,7 @@ none
 
 **Example Blockchain Output**
 
-```js
-BigNumber { s: 1, e: 0, c: [ 0 ] }
-```
+'0'
 
 ***
 
@@ -1043,9 +1031,7 @@ none
 
 **Example Blockchain Output**
 
-```js
-BigNumber { s: 1, e: 2, c: [ 470 ] }
- ```
+'470'
 
 ***
 
@@ -1281,7 +1267,7 @@ msg.sender should be the same with the address of server
   logs: [] }
 ```
 Status can be verified as closed by calling the public variable status in `crowdsale.sol` contract (e.g., `Crowdsale.at(crowdsale).status.call()`) which returns a closed state out of 6 states (Pending, Open, Closed, WaitingForInvoicePayment, PaymentReceived, Completed - from 0 to 5):
-`BigNumber { s: 1, e: 0, c: [ 2 ] }`
+'2'
 
 ***
 
