@@ -19,22 +19,20 @@ All smart contract function arguments that have type `bytes` - `bytes1-32` shoul
             gas: 3000000,
         })
 ```
-4. Big Number - some smart contract functions return type uint which is received in web3 in [Big Number](https://github.com/ethereum/wiki/wiki/JavaScript-API#a-note-on-big-numbers-in-web3js) format. E.g., 
-```js
-BigNumber { s: 1, e: 0, c: [ 2 ] }
-```
-Using the `.toNumber()` function on the output above returns 2.
+4. Numbers as String - some smart contract functions return type uint which is received in js as String '140' format. E.g., 
+'140'
+Using the `Number.parseInt` function on the output above returns 140.
 
 5. hexString - some smart contract functions return type bytes32 - For example, `getCurrencySymbol` returns the bytes32 currency symbol, e.g., GBP as hexString. The web3 functions:  
 ```js 
-web3.toAscii(hexString) 
+web3.utils.toAscii(hexString)
 ``` 
  ```js 
-web3.toUtf8(hexString) 
+web3.utils.toUtf8(hexString) 
 ``` 
 can be used to convert this to a readable String. E.g., 
 ```js 
-web3.toUtf8("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420")
+web3.utils.toUtf8("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420")
 ``` 
 converts to "MarketPay.io is deploying Smart "
 
