@@ -19,7 +19,7 @@ All smart contract function arguments that have type `bytes` - `bytes1-32` shoul
             gas: 3000000,
         })
 ```
-4. Numbers as String - some smart contract functions return type uint which is received in js as String '140' format. E.g., 
+4. Numbers as String - some smart contract functions return type uint which is received in js as a String - '140' format. E.g., 
 '140'
 Using the `Number.parseInt` function on the output above returns 140.
 
@@ -341,7 +341,7 @@ none
 
 **Example Blockchain Output**
 
-String '2'
+String - '2'
 ***
 
 
@@ -377,7 +377,7 @@ none
 
 **Example Blockchain Output**
 
-String '2'
+String - '2'
 
 ***
 
@@ -460,7 +460,7 @@ none
 
 **Example Blockchain Output**
 
-String '1000'
+String - '1000'
 ***
 
 
@@ -496,7 +496,7 @@ none
 
 **Example Blockchain Output**
 
-String '0'
+String - '0'
 
 ***
 
@@ -1029,7 +1029,7 @@ none
 
 **Example Blockchain Output**
 
-String '470'
+String - '470'
 
 ***
 
