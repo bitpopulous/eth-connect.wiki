@@ -341,7 +341,7 @@ none
 
 **Example Blockchain Output**
 
-'2'
+String '2'
 ***
 
 
@@ -377,9 +377,7 @@ none
 
 **Example Blockchain Output**
 
-'2'
-
-Using the `.toNumber()` function on the output returns 2.
+String '2'
 
 ***
 
@@ -462,7 +460,7 @@ none
 
 **Example Blockchain Output**
 
-'1000'
+String '1000'
 ***
 
 
@@ -498,7 +496,7 @@ none
 
 **Example Blockchain Output**
 
-'0'
+String '0'
 
 ***
 
@@ -1031,7 +1029,7 @@ none
 
 **Example Blockchain Output**
 
-'470'
+String '470'
 
 ***
 
@@ -1119,7 +1117,7 @@ none
 
 This is a hex string which can be converted using web3 functions. E.g., 
  ```js
-web3.toAscii("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420") 
+web3.utils.toAscii("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61727420") 
 ```
 "MarketPay.io is deploying Smart "
  
