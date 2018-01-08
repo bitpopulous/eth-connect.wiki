@@ -1444,3 +1444,513 @@ Send
 ```
 
 ***
+
+
+
+### **fundBeneficiary**
+
+```js
+fundBeneficiary: (connect, contract, from, crowdsaleAddr)
+```
+
+Funds an invoice crowdsale address with tokens.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The invoice crowdsale address to fund.
+
+**Returns**
+
+none
+**Example Blockchain Output**
+
+```js
+{ tx: '0xc9d98dee6b6aa0c031f5636db9f6af671cf21c9d8be653a3b2b8dd88f20872fe',
+  receipt:
+   { transactionHash: '0xc9d98dee6b6aa0c031f5636db9f6af671cf21c9d8be653a3b2b8dd88f20872fe',
+     transactionIndex: 0,
+     blockHash: '0x4b01b4d424340983dcd3b02402e2019873362d11b6570c2830575c3a6bc2e570',
+     blockNumber: 22,
+     gasUsed: 104275,
+     cumulativeGasUsed: 104275,
+     contractAddress: null,
+     logs: [ [Object], [Object], [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0xc9d98dee6b6aa0c031f5636db9f6af671cf21c9d8be653a3b2b8dd88f20872fe',
+       blockHash: '0x4b01b4d424340983dcd3b02402e2019873362d11b6570c2830575c3a6bc2e570',
+       blockNumber: 22,
+       address: '0x1a49d5f0639908b4d8df6048f6e8d5502bfb0f6b',
+       type: 'mined',
+       event: 'EventInternalTransfer',
+       args: [Object] },
+     { logIndex: 2,
+       transactionIndex: 0,
+       transactionHash: '0xc9d98dee6b6aa0c031f5636db9f6af671cf21c9d8be653a3b2b8dd88f20872fe',
+       blockHash: '0x4b01b4d424340983dcd3b02402e2019873362d11b6570c2830575c3a6bc2e570',
+       blockNumber: 22,
+       address: '0x1a49d5f0639908b4d8df6048f6e8d5502bfb0f6b',
+       type: 'mined',
+       event: 'EventBeneficiaryFunded',
+       args: [Object] } ] }
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0xc9d98dee6b6aa0c031f5636db9f6af671cf21c9d8be653a3b2b8dd88f20872fe',
+  blockHash: '0x4b01b4d424340983dcd3b02402e2019873362d11b6570c2830575c3a6bc2e570',
+  blockNumber: 22,
+  address: '0x1a49d5f0639908b4d8df6048f6e8d5502bfb0f6b',
+  type: 'mined',
+  event: 'EventInternalTransfer',
+  args:
+   { currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     fromId: '0x506f70756c6f7573000000000000000000000000000000000000000000000000',
+     toId: '0x4200000000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
+
+
+{ logIndex: 2,
+  transactionIndex: 0,
+  transactionHash: '0xcf34484785055263cb3009d7dfa3a73fdd781294d744576e93d78093dc8d8bb2',
+  blockHash: '0x4d15e4a15da4bd93e93c8e005308f6edcea36f02a93d9d1a0dd3c5c4f5e068ee',
+  blockNumber: 49,
+  address: '0xfa942173c258aff787fc6e403246117f3e436311',
+  type: 'mined',
+  event: 'EventBeneficiaryFunded',
+  args:
+   { crowdsaleAddr: '0xbdb7515613c56debd6dcc9bac86c909a592f4dc8',
+     borrowerId: '0x4200000000000000000000000000000000000000000000000000000000000000',
+     currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
+ ```
+
+***
+
+
+
+### **refundLosingGroups**
+
+```js
+refundLosingGroups: (connect, contract, from, crowdsaleAddr)
+```
+
+Transfers refund to loosing groups after crowdsale has closed. This function has to be split, because it might exceed the gas limit, if the groups and bidders are too many.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The invoice crowdsale address to fund.
+
+**Returns**
+
+none
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+
+
+
+
+### **refundLosingGroupBidder**
+
+```js
+refundLosingGroupBidder: (connect, contract, from,  crowdsaleAddr, groupIndex, bidderIndex)
+```
+
+Transfers refund to a bidder after crowdsale has closed.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The invoice crowdsale address to fund.
+5. uint groupIndex - Group id used to find group among collection of groups.
+6. uint bidderIndex - Bidder id used to find bidder among collection of bidders in a group.
+
+
+**Returns**
+
+none
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+
+### **invoicePaymentReceived**
+
+```js
+invoicePaymentReceived: (connect, contract, from,  crowdsaleAddr, paidAmount)
+```
+
+Transfers payment to invoice crowdsale contract waiting for payment.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The invoice crowdsale address to fund.
+5. uint paidAmount - The amount to be paid.
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+
+
+### **fundWinnerGroup**
+
+```js
+fundWinnerGroup: (connect, contract, from, crowdsaleAddr)
+```
+
+Transfers funds/payment to bidders in winner group based on contributions/total bid.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The invoice crowdsale address to fund.
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+
+
+
+
+### **fundWinnerGroupBidder**
+
+```js
+fundWinnerGroupBidder: (connect, contract, from, crowdsaleAddr, bidderIndex)
+```
+
+Transfers funds/payment to a bidder in winner group.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address crowdsaleAddr - The invoice crowdsale address to fund.
+5. uint bidderIndex - The ID used to find the bidder among collection of bidders in the winner group  with winnerGroupIndex.
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+
+
+
+
+
+### **createDepositContract**
+
+```js
+createDepositContract: (connect, contract, from, clientId)
+```
+
+This method creates a new deposit contract linked to a client ID. This function triggers an event when deposit contract is created
+
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender or `from:` address should be the same with the address of server.
+
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 clientId - A client id linked to the deposit contract
+
+**Returns**
+
+none
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+
+
+
+
+### **deposit**
+
+```js
+deposit: (connect, contract, from, clientId, tokenContract, receiveCurrency, depositAmount, receiveAmount)
+```
+
+Deposits an amount of tokens linked to a client ID. The client receives the receiveAmount in the receiveCurrency and  the amount is sent from populous and linked to clientId on the ledger in the specified currency. When the actor deposits funds into the platform, an equivalent amount of tokens is deposited into his account.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender or `from:` address should be the same with the address of server.
+
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 clientId - A client id linked to the deposit contract
+5. address tokenContract - The token contract.
+6. bytes32 receiveCurrency - The currency symbol.
+7. uint depositAmount - The deposit amount.
+8. uint receiveAmount - The receive amount.
+
+**Returns**
+
+1. bool - A boolean value indicating whether or not a deposit transaction has been made with success.
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+
+
+
+### **releaseDeposit**
+
+```js
+releaseDeposit: (connect, contract, from, clientId, tokenContract, releaseCurrency, receiver, depositIndex)
+```
+
+This method is called to release a deposit to an address/wallet.
+
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender or `from:` address should be the same with the address of server.
+
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 clientId - A client id linked to the deposit contract
+5. address tokenContract - The token contract.
+6. bytes32 receiveCurrency - The currency symbol.
+7. address receiver - The address/wallet of the receiver.
+8. uint depositIndex - A boolean value indicating whether or not a deposit has been updated with success.
+
+**Returns**
+
+1. bool - A boolean value indicating whether or not a deposit transaction has been made with success.
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
