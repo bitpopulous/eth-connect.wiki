@@ -1923,7 +1923,8 @@ none
  Example output log with event arguments:
 
  ```js
-logs[0] { logIndex: 0,
+logs[0] 
+{ logIndex: 0,
   transactionIndex: 0,
   transactionHash: '0xc69184f82cfa3f003714b34be8f3d5e21516ea35902a433a3db81d09fb4425f0',
   blockHash: '0x1f80e5c159c5383c715fe8c1dde9029edc464573441a4b94c02173dd6690199e',
@@ -1935,8 +1936,19 @@ logs[0] { logIndex: 0,
    { currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
      amount: BigNumber { s: 1, e: 2, c: [Array] } } }
 
-
-
+logs[1]
+{ logIndex: 2,
+  transactionIndex: 0,
+  transactionHash: '0x2e9fa2ad8c27b3ab86c837ff8ed9d2228f951d3971e2e1d13f7ab6f713302623',
+  blockHash: '0x6129735942a6ff7eaeddb71fe9e7183ed6a0a97f270f1fbc7b3b73d9ae5d6423',
+  blockNumber: 240,
+  address: '0x17ea263dcc96c4e5cc06137f6801a1e685b83edf',
+  type: 'mined',
+  event: 'EventPaymentReceived',
+  args:
+   { crowdsaleAddr: '0xaa7e827615c16067a35d1bedf53b9c5fc2e84e9a',
+     currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
  ```
 
 ***
