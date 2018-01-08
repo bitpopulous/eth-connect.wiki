@@ -1962,3 +1962,167 @@ msg.sender or `from:` address should be the same with the address of server.
  ```
 
 ***
+
+
+
+
+
+
+# **DepositContractsManager.sol**
+
+
+
+### **getDepositAddress**
+
+```js
+getDepositAddress: (connect, contract, from, clientId)
+```
+
+Gets the deposit address linked to a given client ID.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 clientId - The client id for which a deposit contract is created.
+
+**Returns**
+
+1. address - The deposit address.
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+
+***
+
+
+
+
+### **getActiveDepositList**
+
+```js 
+getActiveDepositList: (connect, contract, from, clientId, tokenContract, receiveCurrency)
+```
+
+Gets the length of deposits linked to a given client ID, token contract and currency.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 clientId - The client id for which a deposit contract is created.
+5. address tokenContract - The token contract
+6. bytes32 receiveCurrency - The currency symbol
+
+**Returns**
+
+1. uint - The length of a deposit list linked to the client ID, token contract and currency.
+2. uint - The token amount deposited.
+3. uint - The token amount received.
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+
+***
+
+
+
+
+### **getActiveDeposit**
+
+```js
+getActiveDeposit: (connect, contract, from, clientId, tokenContract, receiveCurrency, depositIndex)
+```
+
+Gets the details of a deposit.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 clientId - The client id for which a deposit contract is created.
+5. address tokenContract - The token contract.
+6. bytes32 receiveCurrency - The currency symbol.
+7. uint depositIndex - The ID of a particular deposit in a deposit list.
+
+**Returns**
+
+1. uint - Deposited amount.
+2. uint - Received amount.
+3. bool - Boolean value to indicate if deposit is released or not.
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+
+***
+
