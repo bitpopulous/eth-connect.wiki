@@ -78,6 +78,14 @@ converts to "MarketPay.io is deploying Smart "
   * [deposit()](#deposit)
   * [releaseDeposit()](#releasedeposit)
 
+* [CurrencyToken.sol](#currencytokensol)
+  * [transferToContract()](#transfertocontract)
+  * [balanceOf()](#balanceof)
+
+* [DepositContractsManager.sol](#depositcontractsmanagersol)
+  * [getDepositAddress()](#getdepositaddress)
+  * [getActiveDepositList()](#getactivedepositlist)
+  * [getActiveDeposit()](#getactivedeposit)
 
 
 # **Crowdsale.sol**
