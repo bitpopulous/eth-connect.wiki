@@ -88,6 +88,104 @@ converts to "MarketPay.io is deploying Smart "
   * [getActiveDeposit()](#getactivedeposit)
 
 
+# **CurrencyToken.sol**
+
+
+### **balanceOf**
+
+```js
+balanceOf: (connect, contract, from, _owner)
+```
+
+Checks the balance of an address without changing the state of the blockchain.
+
+**Accessibility**
+
+Public
+
+
+**Type**
+
+Call/View
+
+**Conditions**
+
+none
+
+**Parameters**
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _owner - The address to check.
+
+**Returns**
+
+1. uint256 - An unsigned integer representing the token balance of the address.
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+### **transferToContract**
+
+```js
+transferToContract: (connect, contract, from, _to, _value, _data)
+```
+
+The transferToContract function is called when transaction target is a contract.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+The balance of sender must be > 0 and <= amount to transfer
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _to - The address to send the tokens to.
+5. uint _value - The amount of tokens to transfer.
+6. bytes _data - The payload/data that can accompany a transaction.
+
+**Returns**
+
+1. bool - A boolean value True/False to indicate a successful transfer
+
+**Example Blockchain Output**
+
+```js
+
+ ```
+
+ Example output log with event arguments:
+
+ ```js
+
+ ```
+
+***
+
+
+
 # **Crowdsale.sol**
 
 
