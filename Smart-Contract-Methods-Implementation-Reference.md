@@ -1618,6 +1618,7 @@ none
 **Returns**
 
 none
+
 **Example Blockchain Output**
 
 ```js
@@ -1656,6 +1657,7 @@ none
  Example output log with event arguments:
 
  ```js
+logs[0]
 { logIndex: 0,
   transactionIndex: 0,
   transactionHash: '0xc9d98dee6b6aa0c031f5636db9f6af671cf21c9d8be653a3b2b8dd88f20872fe',
@@ -1670,7 +1672,7 @@ none
      toId: '0x4200000000000000000000000000000000000000000000000000000000000000',
      amount: BigNumber { s: 1, e: 2, c: [Array] } } }
 
-
+logs[1]
 { logIndex: 2,
   transactionIndex: 0,
   transactionHash: '0xcf34484785055263cb3009d7dfa3a73fdd781294d744576e93d78093dc8d8bb2',
