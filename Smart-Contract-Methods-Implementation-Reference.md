@@ -1343,14 +1343,21 @@ none
 
  ```js
 { logIndex: 0,
-  transactionIndex: 0,
-  transactionHash: '0x6d14aba0e52703958c60647c6e63c7cfe21af6105b179e38c945715a01c0e831',
-  blockHash: '0xf6576d52de514fc033d95dce838dcd5dc54cb67a701a78daf3898344ae11e4a4',
-  blockNumber: 1192,
-  address: '0x309515848c7cd081206359df586cf0978c8c5a31',
-  type: 'mined',
-  event: 'EventNewCrowdsale',
-  args: { crowdsale: '0xb04be65cb35384c5f76f3d0e2f5ab65a9a02f701' } }
+transactionIndex: 0,
+transactionHash: '0xc9aba4bb17ed688b5ef19cae70d763ec7c7120aeb12b25851bdd542e689162e5',
+blockHash: '0xc3b9fec78aaee920d526ac1df73419df6f14de7ef2a199cea616d2d57cb9dba8',
+blockNumber: 36,
+address: '0xef04281ab5b80c490a9faf43386e6968fb0f6929',
+type: 'mined',
+event: 'EventNewCrowdsale',
+args:
+{ crowdsale: '0x0d62b9eda58fb6afbc29e648d55bf1f66bf095b6',
+_currencySymbol: '0x4742500000000000000000000000000000000000000000000000000000000000',
+_borrowerId: '0x4200000000000000000000000000000000000000000000000000000000000000',
+_invoiceId: '0x2338383838000000000000000000000000000000000000000000000000000000',
+_invoiceNumber: '#8888',
+_invoiceAmount: BigNumber { s: 1, e: 2, c: [Array] },
+_fundingGoal: BigNumber { s: 1, e: 2, c: [Array] } } }
  ```
 ***
 
