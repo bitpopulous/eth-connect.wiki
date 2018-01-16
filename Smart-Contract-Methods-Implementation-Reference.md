@@ -50,7 +50,7 @@ converts to "MarketPay.io is deploying Smart "
   * [getWinnerGroupIndex()](#getwinnergroupindex)
   * [getDeadlineReached()](#getdeadlinereached)
   * [getClosedNoBids()](#getclosednobids)
-
+  * [closeCrowdsale()](#closecrowdsale)
 
 
 * [Populous.sol](#populoussol)
@@ -65,7 +65,6 @@ converts to "MarketPay.io is deploying Smart "
   * [getCurrency()](#getcurrency)
   * [getCurrencySymbol()](#getcurrencysymbol)
   * [createCrowdsale()](#createcrowdsale)
-  * [closeCrowdsale()](#closecrowdsale)
   * [bid()](#bid)
   * [initialBid()](#initialbid)
   * [fundBeneficiary()](#fundbeneficiary)
@@ -259,6 +258,61 @@ Crowdsale deadline reached and no bids.
 none
 
 ***
+
+
+
+### **closeCrowdsale**
+
+```js
+closeCrowdsale: (connect, contract, from)
+```
+
+This method closes an open crowdsale.
+
+**Accessibility**
+
+Public
+
+**Type**
+
+Send
+
+**Conditions**
+
+msg.sender should be the same with the address of server
+
+
+**Parameters**
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a Populous.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+
+**Returns**
+
+1. bool - A boolean value to indicate(True/False) whether the transaction is successful or not
+
+**Example Blockchain Output**
+
+```js
+{ tx: '0x0e155c4ca822d6adcba324e63fad34790664dd6a58d1c5f7a095bac6b5ffe275',
+  receipt:
+   { transactionHash: '0x0e155c4ca822d6adcba324e63fad34790664dd6a58d1c5f7a095bac6b5ffe275',
+     transactionIndex: 0,
+     blockHash: '0x497a26b1d875dd431fb00a67b706d51f3f3ec6fa108f17b1740fcf393843df0d',
+     blockNumber: 952,
+     gasUsed: 37684,
+     cumulativeGasUsed: 37684,
+     contractAddress: null,
+     logs: [ [Object] ],
+     status: 1 },
+  logs: [] }
+```
+Status can be verified as closed by calling the public variable status in `crowdsale.sol` contract (e.g., `Crowdsale.at(crowdsale).status.call()`) which returns a closed state out of 6 states (Pending, Open, Closed, WaitingForInvoicePayment, PaymentReceived, Completed - from 0 to 5):
+'2'
+
+***
+
 
 
 ### **getClosedNoBids**
@@ -1274,7 +1328,7 @@ web3.utils.toAscii("0x4d61726b65745061792e696f206973206465706c6f79696e6720536d61
 ### **createCrowdsale**
 
 ```js
-createCrowdsale: (connect, contract, from, _currencySymbol, _borrowerId, _invoiceId, _invoiceNumber, _invoiceAmount, _fundingGoal, _platformTaxPercent, _signedDocumentIPFSHash)
+createCrowdsale: (connect, contract, from, _currencySymbol, _borrowerId, _invoiceId, _invoiceNumber, _invoiceAmount, _fundingGoal, _platformTaxPercent, _signedDocumentIPFSHash, _extraTime)
 ```
 
 Creates a new Crowdsale contract instance for an invoice crowdsale.
@@ -1306,6 +1360,7 @@ Send
 9. uint _fundingGoal - The funding goal of the borrower.
 10. uint _platformTaxPercent - The percentage charged by the platform.
 11. string_signedDocumentIPFSHash - The hash of related invoice documentation saved on IPFS.
+12. uint _extraTime - amount of time in minutes to be added to crowdsale deadline.
 
 
 **Returns**
@@ -1361,61 +1416,6 @@ _fundingGoal: BigNumber { s: 1, e: 2, c: [Array] } } }
  ```
 ***
 
-
-
-
-### **closeCrowdsale**
-
-```js
-closeCrowdsale: (connect, contract, from, crowdsaleAddr)
-```
-
-This method closes an open crowdsale.
-
-**Accessibility**
-
-Public
-
-**Type**
-
-Send
-
-**Conditions**
-
-msg.sender should be the same with the address of server
-
-
-**Parameters**
-
-1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
-2.	address contract – The address of a Populous.sol smart contract instance.
-3.	address from - The blockchain wallet/address used as the caller of the function.
-4. address crowdsaleAddr - The address of crowdsale to close
-
-**Returns**
-
-1. bool - A boolean value to indicate(True/False) whether the transaction is successful or not
-
-**Example Blockchain Output**
-
-```js
-{ tx: '0x0e155c4ca822d6adcba324e63fad34790664dd6a58d1c5f7a095bac6b5ffe275',
-  receipt:
-   { transactionHash: '0x0e155c4ca822d6adcba324e63fad34790664dd6a58d1c5f7a095bac6b5ffe275',
-     transactionIndex: 0,
-     blockHash: '0x497a26b1d875dd431fb00a67b706d51f3f3ec6fa108f17b1740fcf393843df0d',
-     blockNumber: 952,
-     gasUsed: 37684,
-     cumulativeGasUsed: 37684,
-     contractAddress: null,
-     logs: [ [Object] ],
-     status: 1 },
-  logs: [] }
-```
-Status can be verified as closed by calling the public variable status in `crowdsale.sol` contract (e.g., `Crowdsale.at(crowdsale).status.call()`) which returns a closed state out of 6 states (Pending, Open, Closed, WaitingForInvoicePayment, PaymentReceived, Completed - from 0 to 5):
-'2'
-
-***
 
 
 
