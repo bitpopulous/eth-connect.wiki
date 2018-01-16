@@ -1999,13 +1999,54 @@ none
 **Example Blockchain Output**
 
 ```js
-
+{ tx: '0xc440b8a98e5b33921e86ac2c96509f90e3b948c25a03a08ed456744f8e3087dc',
+  receipt:
+   { transactionHash: '0xc440b8a98e5b33921e86ac2c96509f90e3b948c25a03a08ed456744f8e3087dc',
+     transactionIndex: 0,
+     blockHash: '0x0b03b96ca8fd47bfcb73bd6e145b8812c5e67cc42a273286a25b56bec0755721',
+     blockNumber: 855,
+     gasUsed: 175959,
+     cumulativeGasUsed: 175959,
+     contractAddress: null,
+     logs: [ [Object], [Object], [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0xc440b8a98e5b33921e86ac2c96509f90e3b948c25a03a08ed456744f8e3087dc',
+       blockHash: '0x0b03b96ca8fd47bfcb73bd6e145b8812c5e67cc42a273286a25b56bec0755721',
+       blockNumber: 855,
+       address: '0x956ed502ff36e91d7e0f146d5aa4cc55a6c63ffa',
+       type: 'mined',
+       event: 'EventInternalTransfer',
+       args: [Object] },
+     { logIndex: 2,
+       transactionIndex: 0,
+       transactionHash: '0xc440b8a98e5b33921e86ac2c96509f90e3b948c25a03a08ed456744f8e3087dc',
+       blockHash: '0x0b03b96ca8fd47bfcb73bd6e145b8812c5e67cc42a273286a25b56bec0755721',
+       blockNumber: 855,
+       address: '0x956ed502ff36e91d7e0f146d5aa4cc55a6c63ffa',
+       type: 'mined',
+       event: 'EventWinnerGroupBidderFunded',
+       args: [Object] } ] }
  ```
 
  Example output log with event arguments:
 
  ```js
-
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0xc440b8a98e5b33921e86ac2c96509f90e3b948c25a03a08ed456744f8e3087dc',
+  blockHash: '0x0b03b96ca8fd47bfcb73bd6e145b8812c5e67cc42a273286a25b56bec0755721',
+  blockNumber: 855,
+  address: '0x956ed502ff36e91d7e0f146d5aa4cc55a6c63ffa',
+  type: 'mined',
+  event: 'EventInternalTransfer',
+  args:
+   { currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     fromId: '0x506f70756c6f7573000000000000000000000000000000000000000000000000',
+     toId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
  ```
 
 ***
@@ -2103,13 +2144,40 @@ none
 **Example Blockchain Output**
 
 ```js
-
+{ transactionHash: '0xfb9705f5c187c691fdf17a86932502073fd0c5e845791cf1c5bd49713619b114',
+  transactionIndex: 0,
+  blockHash: '0x40a82d5944a5e5bd171337bdbe7e6367d22288c824770eb4013dcb1acbbd2816',
+  blockNumber: 873,
+  gasUsed: 219944,
+  cumulativeGasUsed: 219944,
+  contractAddress: null,
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0xfb9705f5c187c691fdf17a86932502073fd0c5e845791cf1c5bd49713619b114',
+       blockHash: '0x40a82d5944a5e5bd171337bdbe7e6367d22288c824770eb4013dcb1acbbd2816',
+       blockNumber: 873,
+       address: '0x9dd6befb6b58c5b64b0cdd2a011c657b5955c2a0',
+       data: '0x4100000000000000000000000000000000000000000000000000000000000000000000000000000000000000f2c50b6835ae27b9b5ab1efba188def7d8a222b2',
+       topics: [Array],
+       type: 'mined' } ],
+  status: 1 }
  ```
 
  Example output log with event arguments:
 
  ```js
-
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0xfb9705f5c187c691fdf17a86932502073fd0c5e845791cf1c5bd49713619b114',
+  blockHash: '0x40a82d5944a5e5bd171337bdbe7e6367d22288c824770eb4013dcb1acbbd2816',
+  blockNumber: 873,
+  address: '0x9dd6befb6b58c5b64b0cdd2a011c657b5955c2a0',
+  type: 'mined',
+  event: 'EventNewDepositContract',
+  args:
+   { clientId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     depositContractAddress: '0xf2c50b6835ae27b9b5ab1efba188def7d8a222b2' } }
  ```
 
 ***
@@ -2158,13 +2226,96 @@ msg.sender or `from:` address should be the same with the address of server.
 **Example Blockchain Output**
 
 ```js
-
+{ tx: '0x444f4a1c837ced802fcadab24c4c70a7cdb6f081c2509da275f175f4fb21b4be',
+  receipt:
+   { transactionHash: '0x444f4a1c837ced802fcadab24c4c70a7cdb6f081c2509da275f175f4fb21b4be',
+     transactionIndex: 0,
+     blockHash: '0x8f47eb2b5b6ac874d1f2f88b21ce9cdf6f3db0dea39ab5935e9219e13dfaa0eb',
+     blockNumber: 930,
+     gasUsed: 189452,
+     cumulativeGasUsed: 189452,
+     contractAddress: null,
+     logs: [ [Object], [Object], [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 0,
+       transactionIndex: 0,
+       transactionHash: '0x444f4a1c837ced802fcadab24c4c70a7cdb6f081c2509da275f175f4fb21b4be',
+       blockHash: '0x8f47eb2b5b6ac874d1f2f88b21ce9cdf6f3db0dea39ab5935e9219e13dfaa0eb',
+       blockNumber: 930,
+       address: '0xaa94069e20ffc3ef878f12a75e262ef94d2e7cca',
+       type: 'mined',
+       event: 'EventMintTokens',
+       args: [Object] },
+     { logIndex: 1,
+       transactionIndex: 0,
+       transactionHash: '0x444f4a1c837ced802fcadab24c4c70a7cdb6f081c2509da275f175f4fb21b4be',
+       blockHash: '0x8f47eb2b5b6ac874d1f2f88b21ce9cdf6f3db0dea39ab5935e9219e13dfaa0eb',
+       blockNumber: 930,
+       address: '0xaa94069e20ffc3ef878f12a75e262ef94d2e7cca',
+       type: 'mined',
+       event: 'EventInternalTransfer',
+       args: [Object] },
+     { logIndex: 2,
+       transactionIndex: 0,
+       transactionHash: '0x444f4a1c837ced802fcadab24c4c70a7cdb6f081c2509da275f175f4fb21b4be',
+       blockHash: '0x8f47eb2b5b6ac874d1f2f88b21ce9cdf6f3db0dea39ab5935e9219e13dfaa0eb',
+       blockNumber: 930,
+       address: '0xaa94069e20ffc3ef878f12a75e262ef94d2e7cca',
+       type: 'mined',
+       event: 'EventNewDeposit',
+       args: [Object] } ] }
  ```
 
  Example output log with event arguments:
 
  ```js
+{ logIndex: 0,
+  transactionIndex: 0,
+  transactionHash: '0x444f4a1c837ced802fcadab24c4c70a7cdb6f081c2509da275f175f4fb21b4be',
+  blockHash: '0x8f47eb2b5b6ac874d1f2f88b21ce9cdf6f3db0dea39ab5935e9219e13dfaa0eb',
+  blockNumber: 930,
+  address: '0xaa94069e20ffc3ef878f12a75e262ef94d2e7cca',
+  type: 'mined',
+  event: 'EventMintTokens',
+  args:
+   { currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
 
+
+
+{ logIndex: 1,
+  transactionIndex: 0,
+  transactionHash: '0x95385ab0e350cfbe2f07a083ddf26dc98fb29c6b07fc42685c0868bcfef4d005',
+  blockHash: '0x4f27567b8ef9740815e89a178c42287af4467f8760583286fb7410c89c824592',
+  blockNumber: 957,
+  address: '0x7159d2647df0038a536e88ad492160a15445ed03',
+  type: 'mined',
+  event: 'EventInternalTransfer',
+  args:
+   { currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     fromId: '0x506f70756c6f7573000000000000000000000000000000000000000000000000',
+     toId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
+
+
+
+
+{ logIndex: 2,
+  transactionIndex: 0,
+  transactionHash: '0xc98d00f7f5719115ced6f8a4182ae23544cfa0dda51082ffb2262d92ac7e5c1b',
+  blockHash: '0x941afc3b7285f83648798abd6e64718cf6ec250690816efc62bb59e250637a64',
+  blockNumber: 984,
+  address: '0xb7273cbf442ba1d3d41ada428401297f84bb78b8',
+  type: 'mined',
+  event: 'EventNewDeposit',
+  args:
+   { clientId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     tokenContract: '0x5757e6cefa56a3265885a0a5a567f7bbcfa24607',
+     receiveCurrency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     deposited: BigNumber { s: 1, e: 2, c: [Array] },
+     received: BigNumber { s: 1, e: 2, c: [Array] },
+     depositIndex: BigNumber { s: 1, e: 0, c: [Array] } } }
  ```
 
 ***
@@ -2213,13 +2364,94 @@ msg.sender or `from:` address should be the same with the address of server.
 **Example Blockchain Output**
 
 ```js
-
+{ tx: '0xae37c5ce22dab2bcd6f00aca3029a3772e1b0c90982ace4d550af0e79d72a0b5',
+  receipt:
+   { transactionHash: '0xae37c5ce22dab2bcd6f00aca3029a3772e1b0c90982ace4d550af0e79d72a0b5',
+     transactionIndex: 0,
+     blockHash: '0x327b2dc62989d743772753817116533198d8acc598b9082e6a8914491e30576f',
+     blockNumber: 937,
+     gasUsed: 84200,
+     cumulativeGasUsed: 84200,
+     contractAddress: null,
+     logs: [ [Object], [Object], [Object], [Object] ],
+     status: 1 },
+  logs:
+   [ { logIndex: 1,
+       transactionIndex: 0,
+       transactionHash: '0xae37c5ce22dab2bcd6f00aca3029a3772e1b0c90982ace4d550af0e79d72a0b5',
+       blockHash: '0x327b2dc62989d743772753817116533198d8acc598b9082e6a8914491e30576f',
+       blockNumber: 937,
+       address: '0xaa94069e20ffc3ef878f12a75e262ef94d2e7cca',
+       type: 'mined',
+       event: 'EventInternalTransfer',
+       args: [Object] },
+     { logIndex: 2,
+       transactionIndex: 0,
+       transactionHash: '0xae37c5ce22dab2bcd6f00aca3029a3772e1b0c90982ace4d550af0e79d72a0b5',
+       blockHash: '0x327b2dc62989d743772753817116533198d8acc598b9082e6a8914491e30576f',
+       blockNumber: 937,
+       address: '0xaa94069e20ffc3ef878f12a75e262ef94d2e7cca',
+       type: 'mined',
+       event: 'EventDestroyTokens',
+       args: [Object] },
+     { logIndex: 3,
+       transactionIndex: 0,
+       transactionHash: '0xae37c5ce22dab2bcd6f00aca3029a3772e1b0c90982ace4d550af0e79d72a0b5',
+       blockHash: '0x327b2dc62989d743772753817116533198d8acc598b9082e6a8914491e30576f',
+       blockNumber: 937,
+       address: '0xaa94069e20ffc3ef878f12a75e262ef94d2e7cca',
+       type: 'mined',
+       event: 'EventDepositReleased',
+       args: [Object] } ] }
  ```
 
  Example output log with event arguments:
 
  ```js
+{ logIndex: 1,
+  transactionIndex: 0,
+  transactionHash: '0xae37c5ce22dab2bcd6f00aca3029a3772e1b0c90982ace4d550af0e79d72a0b5',
+  blockHash: '0x327b2dc62989d743772753817116533198d8acc598b9082e6a8914491e30576f',
+  blockNumber: 937,
+  address: '0xaa94069e20ffc3ef878f12a75e262ef94d2e7cca',
+  type: 'mined',
+  event: 'EventInternalTransfer',
+  args:
+   { currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     fromId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     toId: '0x506f70756c6f7573000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
 
+
+{ logIndex: 2,
+  transactionIndex: 0,
+  transactionHash: '0x6a0dbf3b13850ac0b61bc3900269e13a482bf8bf9210faabe721811bddb3169f',
+  blockHash: '0x0cf9346b2fee15d6375ea770dae6b4249e6261836cbf91590d5f4fda63f08bb5',
+  blockNumber: 1018,
+  address: '0x72c72295822d8a71e5648edff52209938faaa697',
+  type: 'mined',
+  event: 'EventDestroyTokens',
+  args:
+   { currency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     amount: BigNumber { s: 1, e: 2, c: [Array] } } }
+
+
+
+{ logIndex: 3,
+  transactionIndex: 0,
+  transactionHash: '0x817eb171a0b9ac1cfe932b65732c4e2c31f464f16875108d207890138d9a3f80',
+  blockHash: '0x0abb406784d0787db36490d63adda83462be20344d4fffdd226e7272dac5fd46',
+  blockNumber: 1045,
+  address: '0x8006a3aa3519adf45cff659dfb3a39ebbb61027d',
+  type: 'mined',
+  event: 'EventDepositReleased',
+  args:
+   { clientId: '0x4100000000000000000000000000000000000000000000000000000000000000',
+     tokenContract: '0x4c6a5973890c81de8166207084830e290a8d3651',
+     releaseCurrency: '0x4742500000000000000000000000000000000000000000000000000000000000',
+     deposited: BigNumber { s: 1, e: 2, c: [Array] },
+     received: BigNumber { s: 1, e: 2, c: [Array] },
+     depositIndex: BigNumber { s: 1, e: 0, c: [Array] } } }
  ```
 
 ***
@@ -2267,13 +2499,7 @@ none
 **Example Blockchain Output**
 
 ```js
-
- ```
-
- Example output log with event arguments:
-
- ```js
-
+0x63ce305bb147d1b630fdaf0c9e9fd81154da14d2
  ```
 
 
@@ -2321,14 +2547,11 @@ none
 **Example Blockchain Output**
 
 ```js
-
+[ BigNumber { s: 1, e: 0, c: [ 1 ] },
+  BigNumber { s: 1, e: 2, c: [ 200 ] },
+  BigNumber { s: 1, e: 2, c: [ 190 ] } ]
  ```
 
- Example output log with event arguments:
-
- ```js
-
- ```
 
 
 ***
@@ -2375,15 +2598,11 @@ none
 **Example Blockchain Output**
 
 ```js
-
+ [ BigNumber { s: 1, e: 0, c: [ 1 ] },
+  BigNumber { s: 1, e: 2, c: [ 200 ] },
+  BigNumber { s: 1, e: 2, c: [ 190 ] } ]
  ```
-
- Example output log with event arguments:
-
- ```js
-
- ```
-
+ 
 
 ***
 
