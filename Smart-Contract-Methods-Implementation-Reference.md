@@ -1497,13 +1497,7 @@ Example output log with event arguments:
      fromId: '0x4200000000000000000000000000000000000000000000000000000000000000',
      toId: '0x506f70756c6f7573000000000000000000000000000000000000000000000000',
      amount: BigNumber { s: 1, e: 2, c: [Array] } } }
-crowdsale status 2
-groups count BigNumber { s: 1, e: 0, c: [ 2 ] }
-group details [ 'test group',
-  BigNumber { s: 1, e: 2, c: [ 900 ] },
-  BigNumber { s: 1, e: 0, c: [ 2 ] },
-  BigNumber { s: 1, e: 2, c: [ 900 ] },
-  false ]
+
 ```
 ***
 
