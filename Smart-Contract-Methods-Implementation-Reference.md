@@ -49,7 +49,6 @@ converts to "MarketPay.io is deploying Smart "
   * [getPaidAmount()](#getpaidamount)
   * [getWinnerGroupIndex()](#getwinnergroupindex)
   * [getDeadlineReached()](#getdeadlinereached)
-  * [getClosedNoBids()](#getclosednobids)
   * [closeCrowdsale()](#closecrowdsale)
 
 
@@ -312,45 +311,6 @@ Status can be verified as closed by calling the public variable status in `crowd
 '2'
 
 ***
-
-
-
-### **getClosedNoBids**
-
-```js
-getClosedNoBids: (connect, contract, from)
-```
-
-This method is called when we want to check the boolean value set after calling `checkNoBids`.
-
-**Accessibility**
-
-Public
-
-**Type**
-
-Call/View
-
-**Conditions**
-
-Crowdsale deadline reached with no bids.
-
-**Parameters**
-
-1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
-2.	address contract – The address of a crowdSale.sol smart contract instance.
-3.	address from - The blockchain wallet/address used as the caller of the function.
-
-
-**Returns**
-
-1. bool - A boolean value indicating true/false.
-
-**Example Blockchain Output**
-
-false
-***
-
 
 
 ### **checkDeadline**
