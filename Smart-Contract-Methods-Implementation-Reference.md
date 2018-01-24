@@ -2144,7 +2144,7 @@ none
 ### **deposit**
 
 ```js
-deposit: (connect, contract, from, clientId, tokenContract, receiveCurrency, depositAmount, receiveAmount)
+deposit: (connect, contract, from, clientId, populousTokenContract, receiveCurrency, depositAmount, receiveAmount)
 ```
 
 Deposits an amount of tokens linked to a client ID. The client receives the receiveAmount in the receiveCurrency and  the amount is sent from populous and linked to clientId on the ledger in the specified currency. When the actor deposits funds into the platform, an equivalent amount of tokens is deposited into his account.
@@ -2168,7 +2168,7 @@ msg.sender or `from:` address should be the same with the address of server.
 2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4. bytes32 clientId - A client id linked to the deposit contract
-5. address tokenContract - The token contract.
+5. address populousTokenContract - The Populous token contract.
 6. bytes32 receiveCurrency - The currency symbol.
 7. uint depositAmount - The deposit amount.
 8. uint receiveAmount - The receive amount.
@@ -2265,7 +2265,7 @@ msg.sender or `from:` address should be the same with the address of server.
   event: 'EventNewDeposit',
   args:
    { clientId: '0x4100000000000000000000000000000000000000000000000000000000000000',
-     tokenContract: '0x5757e6cefa56a3265885a0a5a567f7bbcfa24607',
+     populousTokenContract: '0x5757e6cefa56a3265885a0a5a567f7bbcfa24607',
      receiveCurrency: '0x4742500000000000000000000000000000000000000000000000000000000000',
      deposited: BigNumber { s: 1, e: 2, c: [Array] },
      received: BigNumber { s: 1, e: 2, c: [Array] },
@@ -2281,7 +2281,7 @@ msg.sender or `from:` address should be the same with the address of server.
 ### **releaseDeposit**
 
 ```js
-releaseDeposit: (connect, contract, from, clientId, tokenContract, releaseCurrency, receiver, depositIndex)
+releaseDeposit: (connect, contract, from, clientId, populousTokenContract, releaseCurrency, receiver, depositIndex)
 ```
 
 This method is called to release a deposit to an address/wallet.
@@ -2306,7 +2306,7 @@ msg.sender or `from:` address should be the same with the address of server.
 2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4. bytes32 clientId - A client id linked to the deposit contract
-5. address tokenContract - The token contract.
+5. address populousTokenContract - The Populous token contract.
 6. bytes32 receiveCurrency - The currency symbol.
 7. address receiver - The address/wallet of the receiver.
 8. uint depositIndex - A boolean value indicating whether or not a deposit has been updated with success.
@@ -2401,7 +2401,7 @@ msg.sender or `from:` address should be the same with the address of server.
   event: 'EventDepositReleased',
   args:
    { clientId: '0x4100000000000000000000000000000000000000000000000000000000000000',
-     tokenContract: '0x4c6a5973890c81de8166207084830e290a8d3651',
+     populousTokenContract: '0x4c6a5973890c81de8166207084830e290a8d3651',
      releaseCurrency: '0x4742500000000000000000000000000000000000000000000000000000000000',
      deposited: BigNumber { s: 1, e: 2, c: [Array] },
      received: BigNumber { s: 1, e: 2, c: [Array] },
@@ -2465,7 +2465,7 @@ none
 ### **getActiveDepositList**
 
 ```js 
-getActiveDepositList: (connect, contract, from, clientId, tokenContract, receiveCurrency)
+getActiveDepositList: (connect, contract, from, clientId, populousTokenContract, receiveCurrency)
 ```
 
 Gets the length of deposits linked to a given client ID, token contract and currency.
@@ -2489,7 +2489,7 @@ none
 2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4. bytes32 clientId - The client id for which a deposit contract is created.
-5. address tokenContract - The token contract
+5. address populousTokenContract - The Populous token contract
 6. bytes32 receiveCurrency - The currency symbol
 
 **Returns**
@@ -2516,7 +2516,7 @@ none
 ### **getActiveDeposit**
 
 ```js
-getActiveDeposit: (connect, contract, from, clientId, tokenContract, receiveCurrency, depositIndex)
+getActiveDeposit: (connect, contract, from, clientId, populousTokenContract, receiveCurrency, depositIndex)
 ```
 
 Gets the details of a deposit.
@@ -2539,7 +2539,7 @@ none
 2.	address contract – The address of a Populous.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4. bytes32 clientId - The client id for which a deposit contract is created.
-5. address tokenContract - The token contract.
+5. address populousTokenContract - The Populous token contract.
 6. bytes32 receiveCurrency - The currency symbol.
 7. uint depositIndex - The ID of a particular deposit in a deposit list.
 
