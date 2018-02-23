@@ -103,6 +103,225 @@ converts to "MarketPay.io is deploying Smart "
 # **AccessManager.sol**
 
 
+### **AccessManager**
+
+```js
+function AccessManager(address _server, address _guardian)
+```
+ 
+This method is a constructor, called when deploying the `AccessManager.sol` smart contract and sets the `server` and `guardian` addresses when the contract is deployed.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1. address _server - The address to set as the server
+
+2. address _guardian - The address to set as the guardian.
+
+
+**Returns**
+
+none
+
+**Example**
+
+
+***
+
+
+
+
+### **changeServer**
+
+```js
+function changeServer(address _server)
+```
+ 
+This method is called when we want to modify the `server` address that is set by the constructor.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1. address _server – The new address to set as the server.
+
+**Returns**
+
+none
+
+**Example**
+
+
+***
+
+
+### **changeGuardian**
+
+```js
+function changeGuardian(address _guardian)
+```
+ 
+This method is called when we want to modify the `guardian` address that is set by the constructor.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	address _guardian – The new address to set as the guardian.
+
+**Returns**
+
+none
+
+**Example**
+
+
+***
+
+### **changePopulous**
+
+```js
+function changePopulous(address _populous) 
+```
+
+This method is called when we want to modify the populous contract address.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+Msg.sender address must be the same as _guardian address. 
+
+**Parameters**
+
+1.	address _populous – The address to set as populous.
+
+**Returns**
+
+none
+
+**Example**
+
+***
+
+
+
+
+### **isServer**
+
+```js
+function isServer(address sender) 
+```
+
+This is a constant method called when we want to check if an address is the `_server` address set by the constructor when deploying the contract.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	address sender – The address to check.
+
+**Returns**
+
+Boolean – true/false
+
+**Example**
+
+
+***
+
+
+### **isGuardian**
+
+```js
+function isGuardian(address sender)
+```
+
+
+This is a constant method called when we want to check if an address is the `_guardian` address set by the constructor when deploying the contract.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	address sender – The address to check.
+
+**Returns**
+
+Boolean – true/false
+
+**Example**
+
+
+***
+
+
+
+### **isPopulous**
+
+```js
+function isPopulous(address sender)
+```
+
+This is a constant method called when we want to check if an address is the populous address set by the `changePopulous()` function.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1.	address sender – The address to check.
+
+**Returns**
+
+Boolean – true/false
+
+**Example**
+
+
+***
+
+
+
+
 # **DepositContract.sol**
 
 
@@ -199,6 +418,72 @@ none
 
 
 # **withAccessManager.sol**
+
+
+### **withAccessManager**
+
+```js
+function withAccessManager(
+  address _accessManager
+)
+```
+
+Sets the `AccessManager` contract address while deploying this contract`.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+none
+
+**Parameters**
+
+1. address _accessManager - The set address of accessManager contract.
+
+**Returns**
+
+none
+
+**Example**
+
+***
+
+
+
+
+### **updateAccessManager**
+
+```js
+function updateAccessManager(
+  address _accessManager
+)
+```
+
+Updates the AccessManager contract address if msg.sender is `guardian`.
+
+**Accessibility**
+
+Public
+
+**Conditions**
+
+1. Sender's address should be guardian
+
+**Parameters**
+
+1. address _accessManager - The set address of accessManager contract.
+
+**Returns**
+
+none
+
+**Example**
+
+***
+
+
 
 
 # **ERC20Token.sol**
