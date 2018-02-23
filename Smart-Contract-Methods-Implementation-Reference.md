@@ -115,6 +115,12 @@ This method is a constructor, called when deploying the `AccessManager.sol` smar
 
 Public
 
+
+**Type**
+
+Send
+
+
 **Conditions**
 
 none
