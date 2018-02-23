@@ -148,8 +148,8 @@ none
 
 ### **changeServer**
 
-```js
-function changeServer(address _server)
+```js 
+changeServer: (connect, contract, from, _server)
 ```
  
 This method is called when we want to modify the `server` address that is set by the constructor.
@@ -158,19 +158,26 @@ This method is called when we want to modify the `server` address that is set by
 
 Public
 
+**Type**
+
+Send
+
 **Conditions**
 
 none
 
 **Parameters**
 
-1. address _server – The new address to set as the server.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _server – The new address to set as the server.
 
 **Returns**
 
 none
 
-**Example**
+**Example Blockchain Output**
 
 
 ***
@@ -231,7 +238,7 @@ Send
 
 **Conditions**
 
-Msg.sender address must be the same as _guardian address. 
+from address must be the same as _guardian address. 
 
 **Parameters**
 
@@ -268,6 +275,7 @@ Public
 
 Call/View
 
+
 **Conditions**
 
 none
@@ -283,6 +291,7 @@ none
 
 Boolean – true/false
 
+
 **Example Blockchain Output**
 
 ***
@@ -291,9 +300,8 @@ Boolean – true/false
 ### **isGuardian**
 
 ```js
-function isGuardian(address sender)
+isGuardian: (connect, contract, from, sender)
 ```
-
 
 This is a constant method called when we want to check if an address is the `_guardian` address set by the constructor when deploying the contract.
 
@@ -301,20 +309,28 @@ This is a constant method called when we want to check if an address is the `_gu
 
 Public
 
+**Type**
+
+Call/View
+
+
 **Conditions**
 
 none
 
 **Parameters**
 
-1.	address sender – The address to check.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.	address sender – The address to check.
 
 **Returns**
 
 Boolean – true/false
 
-**Example**
 
+**Example Blockchain Output**
 
 ***
 
@@ -323,7 +339,7 @@ Boolean – true/false
 ### **isPopulous**
 
 ```js
-function isPopulous(address sender)
+isPopulous: (connect, contract, from, sender)
 ```
 
 This is a constant method called when we want to check if an address is the populous address set by the `changePopulous()` function.
@@ -332,19 +348,29 @@ This is a constant method called when we want to check if an address is the popu
 
 Public
 
+
+**Type**
+
+Call/View
+
+
 **Conditions**
 
 none
 
 **Parameters**
 
-1.	address sender – The address to check.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.	address sender – The address to check.
 
 **Returns**
 
 Boolean – true/false
 
-**Example**
+
+**Example Blockchain Output**
 
 
 ***
@@ -358,7 +384,7 @@ Boolean – true/false
 ### **DepositContract**
 
 ```js
-function DepositContract(bytes32 _clientId)
+DepositContract: (connect, contract, from, _clientId)
 ```
 
 This method is a constructor, called when deploying the DepositContract.sol smart contract and sets the `clientId` and `manager` variable to msg.sender.
@@ -367,13 +393,21 @@ This method is a constructor, called when deploying the DepositContract.sol smar
 
 Public
 
+
+**Type**
+
+Send
+
 **Conditions**
 
 none
 
 **Parameters**
 
-1. bytes32 _clientId - The client id for which a deposit contract is created.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 _clientId - The client id for which a deposit contract is created.
 
 **Returns**
 
@@ -390,7 +424,7 @@ none
 ### **transfer**
 
 ```js
- function transfer(address populousTokenContract, address _to, uint256 _value)
+transfer: (connect, contract, from, populousTokenContract, _to, _value)
 ```
 
 This method transfers an amount or '_value' of Populous tokens from the deposit contract instance to a '_to' address/wallet.
@@ -398,6 +432,11 @@ This method transfers an amount or '_value' of Populous tokens from the deposit 
 **Accessibility**
 
 Public
+
+
+**Type**
+
+Send
 
 **Conditions**
 
