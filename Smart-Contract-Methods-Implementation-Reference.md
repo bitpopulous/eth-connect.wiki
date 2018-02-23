@@ -133,8 +133,7 @@ none
 
 none
 
-**Example**
-
+**Example Blockchain Output**
 
 ***
 
