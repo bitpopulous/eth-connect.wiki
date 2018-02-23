@@ -10,8 +10,11 @@ This wiki includes reference to smart contract method implementations within the
 All smart contract function arguments that have type `bytes` - `bytes1-32` should be converted to `hex` before calling function.
 
 ##### Smart contract method types
+
 1.	Call/View – these functions are used to view data and do not change blockchain state.
+
 2.	Send – these functions send transactions to the blockchain, alter its state and return transaction log and potential events from blockchain.
+
 3. Gas costs - send functions require gas to call the function on the smart contract. e.g., 
 ```js 
 .send({
@@ -19,6 +22,7 @@ All smart contract function arguments that have type `bytes` - `bytes1-32` shoul
             gas: 3000000,
         })
 ```
+
 4. Numbers as String - some smart contract functions return type uint which is received in js as a String - '140' format. E.g., 
 '140'
 Using the `Number.parseInt` function on the output above returns 140.
