@@ -459,7 +459,7 @@ none
 ### **balanceOf**
 
 ```js
- function balanceOf(address populousTokenContract)
+balanceOf: (connect, contract, from, populousTokenContract)
 ```
 
 This method returns the Populous token balance of the current deposit contract instance using the ERC20 `balanceOf()` method.
@@ -468,13 +468,20 @@ This method returns the Populous token balance of the current deposit contract i
 
 Public
 
+**Type**
+
+Call/View
+
 **Conditions**
 
 none
 
 **Parameters**
 
-1. address populousTokenContract - The address of the Populous token contract.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address populousTokenContract - The address of the Populous token contract.
 
 **Returns**
 
@@ -492,9 +499,7 @@ none
 ### **withAccessManager**
 
 ```js
-function withAccessManager(
-  address _accessManager
-)
+withAccessManager: (connect, contract, from, _accessManager)
 ```
 
 Sets the `AccessManager` contract address while deploying this contract`.
@@ -525,9 +530,7 @@ none
 ### **updateAccessManager**
 
 ```js
-function updateAccessManager(
-  address _accessManager
-)
+updateAccessManager: (connect, contract, from, _accessManager)
 ```
 
 Updates the AccessManager contract address if msg.sender is `guardian`.
@@ -561,10 +564,7 @@ none
 ### **transfer**
 
 ```js
-function transfer(
-  address _to,
-  uint256 _value
-)
+transfer: (connect, contract, from, _to, _value)
 ```
 
 Transfers tokens to a specified address from the message sender. 
@@ -597,11 +597,7 @@ Balance of the msg.sender must be equal or greater than `_value` the amount to t
 ### **transferFrom**
 
 ```js
-function transferFrom(
-  address _from,
-  address _to,
-  uint256 _value
-)
+transferFrom: (connect, contract, from, _from, _to, _value)
 ```
 
 Transfers tokens to an address on behalf of the owner of the tokens.
@@ -633,10 +629,7 @@ none
 ### **approve**
 
 ```js
-function approve(
-  address _spender,
-  uint256 _value
-)
+approve: (connect, contract, from, _spender, _value)
 ```
 
 Allows token owner to approve another address `_spender` to spend an amount `_value` of their tokens on their behalf.
@@ -667,9 +660,7 @@ none
 ### **balanceOf**
 
 ```js
-function balanceOf(
-  address _owner
-)
+balanceOf: (connect, contract, from, _owner)
 ```
 
 Checks and returns the balance of an address `_owner` without changing the state of the blockchain.
@@ -1315,12 +1306,7 @@ none
 ### **withdrawPoken**
 
 ```js
-function withdrawPoken(
-  bytes32 accountId, 
-  address to, 
-  uint amount, 
-  bytes32 currency
-)
+withdrawPoken: (connect, contract, from, accountId, to, amount, currency)
 ```
 
 Mints and transfers an amount of pokens to the wallet - address `to`.
@@ -1355,7 +1341,7 @@ none
 ### **getDepositAddress**
 
 ```js
-function getDepositAddress(bytes32 clientId)
+getDepositAddress: (connect, contract, from, clientId)
 ```
 
 Gets the deposit address linked to a given client ID.
@@ -1398,7 +1384,7 @@ None
 ### **getRecord**
 
 ```js
-function getRecord(bytes32 _crowdsaleId, uint documentIndex)
+getRecord: (connect, contract, from, _crowdsaleId, documentIndex)
 ```
 
 Gets an inserted crowdsale record/block at a particular index. 
@@ -1436,7 +1422,7 @@ none
 ### **getRecordDocumentIndexes**
 
 ```js
-function getRecordDocumentIndexes(bytes32 _crowdsaleId)
+getRecordDocumentIndexes: (connect, contract, from, _crowdsaleId)
 ```
 
 Gets the total number of inserted crowdsale record/blocks for a particular crowdsale Id. 
