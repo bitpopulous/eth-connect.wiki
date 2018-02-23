@@ -106,7 +106,7 @@ converts to "MarketPay.io is deploying Smart "
 ### **AccessManager**
 
 ```js
-function AccessManager(address _server, address _guardian)
+AccessManager: (connect, contract, from, _server, _guardian)
 ```
  
 This method is a constructor, called when deploying the `AccessManager.sol` smart contract and sets the `server` and `guardian` addresses when the contract is deployed.
@@ -121,9 +121,12 @@ none
 
 **Parameters**
 
-1. address _server - The address to set as the server
 
-2. address _guardian - The address to set as the guardian.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _server - The address to set as the server
+5. address _guardian - The address to set as the guardian.
 
 
 **Returns**
