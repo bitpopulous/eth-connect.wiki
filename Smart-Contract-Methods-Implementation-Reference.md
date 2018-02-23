@@ -179,7 +179,7 @@ none
 ### **changeGuardian**
 
 ```js
-function changeGuardian(address _guardian)
+changeGuardian: (connect, contract, from, _guardian)
 ```
  
 This method is called when we want to modify the `guardian` address that is set by the constructor.
@@ -192,15 +192,23 @@ Public
 
 none
 
+**Type**
+
+Send
+
 **Parameters**
 
-1.	address _guardian – The new address to set as the guardian.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.	address _guardian – The new address to set as the guardian.
 
 **Returns**
 
 none
 
-**Example**
+**Example Blockchain Output**
+
 
 
 ***
@@ -208,7 +216,7 @@ none
 ### **changePopulous**
 
 ```js
-function changePopulous(address _populous) 
+changePopulous: (connect, contract, from, _populous) 
 ```
 
 This method is called when we want to modify the populous contract address.
@@ -217,19 +225,26 @@ This method is called when we want to modify the populous contract address.
 
 Public
 
+**Type**
+
+Send
+
 **Conditions**
 
 Msg.sender address must be the same as _guardian address. 
 
 **Parameters**
 
-1.	address _populous – The address to set as populous.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.	address _populous – The address to set as populous.
 
 **Returns**
 
 none
 
-**Example**
+**Example Blockchain Output**
 
 ***
 
@@ -239,7 +254,7 @@ none
 ### **isServer**
 
 ```js
-function isServer(address sender) 
+isServer: (connect, contract, from, sender) 
 ```
 
 This is a constant method called when we want to check if an address is the `_server` address set by the constructor when deploying the contract.
@@ -248,20 +263,27 @@ This is a constant method called when we want to check if an address is the `_se
 
 Public
 
+
+**Type**
+
+Call/View
+
 **Conditions**
 
 none
 
 **Parameters**
 
-1.	address sender – The address to check.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4.	address sender – The address to check.
 
 **Returns**
 
 Boolean – true/false
 
-**Example**
-
+**Example Blockchain Output**
 
 ***
 
