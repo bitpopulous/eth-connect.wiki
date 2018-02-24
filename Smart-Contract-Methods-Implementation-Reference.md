@@ -49,10 +49,8 @@ converts to "MarketPay.io is deploying Smart "
 * [AccessManager.sol](#accessmanagersol)
   * [AccessManager()](#accessmanager)
   * [changeServer()](#changeserver)
-  * [changeGuardian()](#changeguardian)
   * [changePopulous()](#changepopulous)
   * [isServer()](#isserver)
-  * [isGuardian()](#isguardian)
   * [isPopulous()](#ispopulous)
 
 * [CurrencyToken.sol](#currencytokensol)
