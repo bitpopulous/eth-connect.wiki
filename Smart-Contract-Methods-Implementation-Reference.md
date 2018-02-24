@@ -130,7 +130,6 @@ none
 2.	address contract – The address of a crowdSale.sol smart contract instance.
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4. address _server - The address to set as the server
-5. address _guardian - The address to set as the guardian.
 
 
 **Returns**
@@ -469,7 +468,7 @@ none
 updateAccessManager: (connect, contract, from, _accessManager)
 ```
 
-Updates the AccessManager contract address if msg.sender is `guardian`.
+Updates the AccessManager contract address if msg.sender or `from` address is `server`.
 
 **Accessibility**
 
@@ -482,7 +481,7 @@ Send
 
 **Conditions**
 
-1. from address should be guardian
+`from` address should be server
 
 **Parameters**
 
@@ -710,7 +709,7 @@ none
 destroyTokens: (connect, contract, from, currency, amount)
 ```
 
- Destroys a specified amount of tokens. The method uses a modifier from withAccessManager contract to only permit token guardian to use it.
+ Destroys a specified amount of tokens. The method uses a modifier from withAccessManager contract to only permit `Populous.sol` smart contract to use it.
 
 **Accessibility**
 
@@ -722,7 +721,7 @@ Send
 
 **Conditions**
 
-msg.sender should be the same with the address of guardian.
+msg.sender or `from` address should be the same as the address of Populous.sol.
 
 
 **Parameters**
@@ -761,7 +760,7 @@ Example output log with event arguments:
 destroyTokensFrom: (connect, contract, from, currency, amount)
 ```
 
- Destroys a specified amount of tokens. The method uses a modifier from withAccessManager contract to only permit token guardian to use it.
+ Destroys a specified amount of tokens. The method uses a modifier from withAccessManager contract to only permit `Populous.sol` smart contract to use it.
 
 **Accessibility**
 
@@ -773,7 +772,7 @@ Send
 
 **Conditions**
 
-msg.sender should be the same with the address of guardian.
+msg.sender or `from` should be the same with the address of Populous.sol.
 
 
 **Parameters**
@@ -812,7 +811,7 @@ Example output log with event arguments:
 mintTokens: (connect, contract, from, currency, amount)
 ```
 
-Mints/Generates a specified amount of tokens. The method calls '_mintTokens' and uses a modifier from withAccessManager contract to only permit populous to use it.
+Mints/Generates a specified amount of tokens. The method calls '_mintTokens' and uses a modifier from withAccessManager contract to only permit Populous.sol smart contract to use it.
 
 **Accessibility**
 
@@ -824,7 +823,7 @@ Send
 
 **Conditions**
 
-msg.sender or from address should be the same with the address of guardian.
+msg.sender or `from` address should be the same with the address of Populous.sol.
 
 
 **Parameters**
@@ -887,7 +886,9 @@ none
 3.	address from - The blockchain wallet/address used as the caller of the function.
 4. bytes32 currency - The currency for transaction.
 
+
 **Returns**
+
 
 1. address - The currency address.
 
@@ -1070,7 +1071,7 @@ Send
 
 **Conditions**
 
-msg.sender should be the same with the address of guardian.
+msg.sender or `from` address should be the same with the address of server.
 
 **Parameters**
 
