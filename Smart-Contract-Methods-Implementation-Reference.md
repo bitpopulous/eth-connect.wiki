@@ -183,46 +183,6 @@ none
 ***
 
 
-### **changeGuardian**
-
-```js
-changeGuardian: (connect, contract, from, _guardian)
-```
- 
-This method is called when we want to modify the `guardian` address that is set by the constructor.
-
-**Accessibility**
-
-Public
-
-**Type**
-
-Send
-
-**Conditions**
-
-none
-
-**Type**
-
-Send
-
-**Parameters**
-
-1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
-2.	address contract – The address of a crowdSale.sol smart contract instance.
-3.	address from - The blockchain wallet/address used as the caller of the function.
-4.	address _guardian – The new address to set as the guardian.
-
-**Returns**
-
-none
-
-**Example Blockchain Output**
-
-
-
-***
 
 ### **changePopulous**
 
@@ -242,7 +202,7 @@ Send
 
 **Conditions**
 
-from address must be the same as _guardian address. 
+`from` address must be the same as `server` address in AccessManager.sol. 
 
 **Parameters**
 
@@ -268,7 +228,7 @@ none
 isServer: (connect, contract, from, sender) 
 ```
 
-This is a constant method called when we want to check if an address is the `_server` address set by the constructor when deploying the contract.
+This is a constant method called when we want to check if an address is the `server` address set by the constructor when deploying the contract.
 
 **Accessibility**
 
@@ -300,43 +260,6 @@ Boolean – true/false
 
 ***
 
-
-### **isGuardian**
-
-```js
-isGuardian: (connect, contract, from, sender)
-```
-
-This is a constant method called when we want to check if an address is the `_guardian` address set by the constructor when deploying the contract.
-
-**Accessibility**
-
-Public
-
-**Type**
-
-Call/View
-
-
-**Conditions**
-
-none
-
-**Parameters**
-
-1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
-2.	address contract – The address of a crowdSale.sol smart contract instance.
-3.	address from - The blockchain wallet/address used as the caller of the function.
-4.	address sender – The address to check.
-
-**Returns**
-
-Boolean – true/false
-
-
-**Example Blockchain Output**
-
-***
 
 
 
