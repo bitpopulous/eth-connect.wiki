@@ -104,10 +104,10 @@ converts to "MarketPay.io is deploying Smart "
 ### **AccessManager**
 
 ```js
-AccessManager: (connect, contract, from, _server, _guardian)
+AccessManager: (connect, contract, from, _server)
 ```
  
-This method is a constructor, called when deploying the `AccessManager.sol` smart contract and sets the `server` and `guardian` addresses when the contract is deployed.
+This method is a constructor, called when deploying the `AccessManager.sol` smart contract and sets the `server` address when the contract is deployed.
 
 **Accessibility**
 
