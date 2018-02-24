@@ -448,8 +448,11 @@ none
 
 **Parameters**
 
-1. address populousTokenContract - The address of the ERC20 token contract for PPT which implements the transfer method.
-2. uint256 _value - The amount of tokens to transfer.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address populousTokenContract - The address of the ERC20 token contract for PPT which implements the transfer method.
+5. uint256 _value - The amount of tokens to transfer.
 
 **Returns**
 
@@ -523,7 +526,10 @@ none
 
 **Parameters**
 
-1. address _accessManager - The set address of accessManager contract.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _accessManager - The set address of accessManager contract.
 
 **Returns**
 
@@ -555,11 +561,14 @@ Send
 
 **Conditions**
 
-1. Sender's address should be guardian
+1. from address should be guardian
 
 **Parameters**
 
-1. address _accessManager - The set address of accessManager contract.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _accessManager - The set address of accessManager contract.
 
 **Returns**
 
@@ -594,13 +603,16 @@ Send
 
 **Conditions**
 
-Balance of the msg.sender must be equal or greater than `_value` the amount to transfer.
+Balance of the from address of msg.sender must be equal or greater than `_value` the amount to transfer.
 
 
 **Parameters**
 
-1. address _to - The address to send the tokens to.
-2. uint _value - The amount of tokens to transfer.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _to - The address to send the tokens to.
+5. uint _value - The amount of tokens to transfer.
 
 **Returns**
 
@@ -618,7 +630,7 @@ Balance of the msg.sender must be equal or greater than `_value` the amount to t
 transferFrom: (connect, contract, from, _from, _to, _value)
 ```
 
-Transfers tokens to an address on behalf of the owner of the tokens.
+Transfers tokens to an address on behalf of the owner of the tokens _from address.
 
 **Accessibility**
 
@@ -635,9 +647,13 @@ none
 
 **Parameters**
 
-1. address _from - The address to debit.
-2. address _to - The address to credit.
-3. uint256 _value - The amount to send.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _from - The address to debit.
+5. address _to - The address to credit.
+6. uint256 _value - The amount to send.
+
 
 **Returns**
 
@@ -655,7 +671,7 @@ none
 approve: (connect, contract, from, _spender, _value)
 ```
 
-Allows token owner to approve another address `_spender` to spend an amount `_value` of their tokens on their behalf.
+Allows token owner with `from` address to approve another address `_spender` to spend an amount `_value` of their tokens on their behalf.
 
 **Accessibility**
 
@@ -673,8 +689,11 @@ none
 
 **Parameters**
 
-1. address _spender - The allowed address.
-2. uint256 _value -  The allowed amount.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _spender - The allowed address.
+5. uint256 _value -  The allowed amount.
 
 **Returns**
 
@@ -709,7 +728,10 @@ none
 
 **Parameters**
 
-1. address _owner - The address to check.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _owner - The address to check.
 
 **Returns**
 
@@ -743,8 +765,11 @@ none
 
 **Parameters**
 
-1. address _owner - The address of the token owner.
-1. address  _spender - The address of the allowed spender.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. address _owner - The address of the token owner.
+5. address  _spender - The address of the allowed spender.
 
 **Returns**
 
@@ -878,7 +903,7 @@ Send
 
 **Conditions**
 
-msg.sender should be the same with the address of guardian.
+msg.sender or from address should be the same with the address of guardian.
 
 
 **Parameters**
@@ -1022,7 +1047,7 @@ Send
 
 **Conditions**
 
-msg.sender or `from:` address should be the same with the address of server.
+msg.sender or `from` address should be the same with the address of server.
 
 
 **Parameters**
@@ -1179,15 +1204,18 @@ Send
 
 **Conditions**
 
-msg.sender should be the same with the address of `server`.
+msg.sender or `from` address should be the same with the address of `server`.
 
 **Parameters**
 
-1. bytes32 _crowdsaleId - The id of the crowdsale
-2. bytes32 _invoiceId - The invoice id
-3. bytes _ipfsHash - The 46 length hash for a crowdsale documentation stored on ipfs
-4. bytes _awsHash - The aws hash of a crowdsale documentation stored on aws
-5. bytes32 _dataType - The data type of the crowdsale documentation
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 _crowdsaleId - The id of the crowdsale
+5. bytes32 _invoiceId - The invoice id
+6. bytes _ipfsHash - The 46 length hash for a crowdsale documentation stored on ipfs
+7. bytes _awsHash - The aws hash of a crowdsale documentation stored on aws
+8. bytes32 _dataType - The data type of the crowdsale documentation
 
 **Returns**
 
@@ -1224,10 +1252,13 @@ There should be an existing crowdsale record or block inserted using the `insert
 
 **Parameters**
 
-1. bytes32 _crowdsaleId - The id of the crowdsale
-2. bytes _dataHash - The hash for a crowdsale documentation
-3. bytes _dataSource - The data source
-4. bytes32 _dataType - The data type of the crowdsale documentation
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 _crowdsaleId - The id of the crowdsale
+5. bytes _dataHash - The hash for a crowdsale documentation
+6. bytes _dataSource - The data source
+7. bytes32 _dataType - The data type of the crowdsale documentation
 
 **Returns**
 
@@ -1254,15 +1285,18 @@ Public
 
 **Conditions**
 
-1. msg.sender should be the same with the address of server.
+1. msg.sender or `from` address should be the same with the address of server.
 2. The currency must exist.
 3. The balance of the address from should be greater than zero.
 
 **Parameters**
 
-1. bytes32 currency - The currency symbol
-2. address from - The address to import and destroy the pokens from.
-3. bytes32 accountId - The client's Id
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 currency - The currency symbol
+5. address from - The address to import and destroy the pokens from.
+6. bytes32 accountId - The client's Id
 
 **Returns**
 
@@ -1291,15 +1325,18 @@ Public
 
 **Conditions**
 
-1. msg.sender should be the same with the address of `server`.
+1. msg.sender or `from` address should be the same with the address of `server`.
 2. The currency must exist.
 
 **Parameters**
 
-1. bytes32 currency - The currency symbol
-2. address to - The address to transfer the pokens to.
-3. bytes32 accountId - The client's Id
-4. uint amount - The amount of pokens to mint and transfer to address to.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 currency - The currency symbol
+5. address to - The address to transfer the pokens to.
+6. bytes32 accountId - The client's Id
+7. uint amount - The amount of pokens to mint and transfer to address to.
 
 **Returns**
 
@@ -1330,7 +1367,10 @@ none
 
 **Parameters**
 
-1. bytes32 clientId - The client id for which a deposit contract is created.
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 clientId - The client id for which a deposit contract is created.
 
 **Returns**
 
@@ -1374,8 +1414,12 @@ none
 
 **Parameters**
 
-1. bytes32 _crowdsaleId - The crowdsale Id
-2. uint documentIndex - The index of the documentation in a crowdsale block.
+
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 _crowdsaleId - The crowdsale Id
+5. uint documentIndex - The index of the documentation in a crowdsale block.
 
 
 **Returns**
@@ -1412,7 +1456,10 @@ none
 
 **Parameters**
 
-1. bytes32 _crowdsaleId - The crowdsale Id
+1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
+2.	address contract – The address of a crowdSale.sol smart contract instance.
+3.	address from - The blockchain wallet/address used as the caller of the function.
+4. bytes32 _crowdsaleId - The crowdsale Id
 
 
 **Returns**
