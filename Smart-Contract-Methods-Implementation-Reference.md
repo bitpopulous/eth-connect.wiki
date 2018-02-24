@@ -195,6 +195,10 @@ This method is called when we want to modify the `guardian` address that is set 
 
 Public
 
+**Type**
+
+Send
+
 **Conditions**
 
 none
@@ -508,6 +512,11 @@ Sets the `AccessManager` contract address while deploying this contract`.
 
 Public
 
+
+**Type**
+
+Send
+
 **Conditions**
 
 none
@@ -538,6 +547,11 @@ Updates the AccessManager contract address if msg.sender is `guardian`.
 **Accessibility**
 
 Public
+
+
+**Type**
+
+Send
 
 **Conditions**
 
@@ -574,6 +588,10 @@ Transfers tokens to a specified address from the message sender.
 
 Public
 
+**Type**
+
+Send
+
 **Conditions**
 
 Balance of the msg.sender must be equal or greater than `_value` the amount to transfer.
@@ -605,6 +623,11 @@ Transfers tokens to an address on behalf of the owner of the tokens.
 **Accessibility**
 
 Public
+
+
+**Type**
+
+Send
 
 **Conditions**
 
@@ -638,6 +661,12 @@ Allows token owner to approve another address `_spender` to spend an amount `_va
 
 Public
 
+
+**Type**
+
+Send
+
+
 **Conditions**
 
 none
@@ -669,6 +698,11 @@ Checks and returns the balance of an address `_owner` without changing the state
 
 Public
 
+
+**Type**
+
+Call/View
+
 **Conditions**
 
 none
@@ -690,10 +724,7 @@ none
 ### **allowance**
 
 ```js
-function allowance(
-  address _owner,
-  address _spender
-)
+allowance: (connect, contract, from, _owner, _spender)
 ```
 
 Checks for the balance of the tokens which a token `_owner` has approved another blockchain wallet owner `_spender` to spend.
@@ -701,6 +732,10 @@ Checks for the balance of the tokens which a token `_owner` has approved another
 **Accessibility**
 
 Public
+
+**Type**
+
+Call/View
 
 **Conditions**
 
@@ -1071,62 +1106,6 @@ Example output log with event arguments:
 
 
 
-
-
-
-### **withdrawPoken**
-
-```js
-withdrawPoken: (connect, contract, from, clientExternal, clientId, currency, amount)
-```
-
-Allows a token owner to withdraw from their wallet to another address.
-
-**Accessibility**
-
-Public
-
-**Type**
-
-Send
-
-**Conditions**
-
-msg.sender should be the same with the address of guardian.
-
-**Parameters**
-
-1.	connect – for network and port connection settings for running blockchain network client (e.g, Geth).
-2.	address contract – The address of a Populous.sol smart contract instance.
-3.	address from - The blockchain wallet/address used as the caller of the function.
-4. address clientExternal - The address to transfer withdrawn amount to.
-5. bytes32 clientId - The client ID.
-6. bytes32 currency - The currency symbol, e.g., GBP.
-7. uint amount - The amount to withdraw.
-
-**Returns**
-
-none
-
-**Example Blockchain Output**
-
-```js
-
- ```
-
-
-Example output log with event arguments:
-
-```js
-
-
-```
-***
-
-
-
-
-
 ### **createCurrency**
 
 ```js
@@ -1183,13 +1162,7 @@ Example output log with event arguments:
 ### **insertBlock**
 
 ```js
-function insertBlock(
-  bytes32 _crowdsaleId, 
-  bytes32 _invoiceId, 
-  bytes _ipfsHash,
-  bytes _awsHash,
-  bytes32 _dataType
-)
+insertBlock: (connect, contract, from, _crowdsaleId, _invoiceId, _ipfsHash, _awsHash, _dataType)
 ```
 
 Creates a new document record for a crowdsale.
@@ -1197,6 +1170,12 @@ Creates a new document record for a crowdsale.
 **Accessibility**
 
 Public
+
+
+**Type**
+
+Send
+
 
 **Conditions**
 
@@ -1226,12 +1205,7 @@ none
 ### **insertSource**
 
 ```js
-function insertSource(
-  bytes32 _crowdsaleId, 
-  bytes _dataHash, 
-  bytes32 _dataSource, 
-  bytes32 _dataType
-)
+insertSource: (connect, contract, from, _crowdsaleId, _dataHash, _dataSource, _dataType)
 ```
 
 Creates a new document record for a crowdsale.
@@ -1240,6 +1214,10 @@ Creates a new document record for a crowdsale.
 
 Public
 
+
+**Type**
+
+Call/View
 **Conditions**
 
 There should be an existing crowdsale record or block inserted using the `insertBlock()` function.
@@ -1265,11 +1243,7 @@ none
 ### **importPokens**
 
 ```js
-function importPokens(
-  bytes32 currency, 
-  address from, 
-  bytes32 accountId
-)
+importPokens: (connect, contract, from, currency, from, accountId)
 ```
 
 Allows a poken owner to import the pokens. This will destroy the pokens from their wallet using the `destroyFrom()` method.
